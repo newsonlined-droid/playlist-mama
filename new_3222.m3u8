@@ -1,8 +1,4 @@
 #EXTM3U x-tvg-url="http://epg.one/epg.xml.gz"
-#EXTINF:-1 group-title="ИНФО" tvg-id="no_epg" tvg-logo="https://i.oneme.ru/i?r=BUFxtygYfQ8hp8NJRyp5v4T3BETEMryXrGR8SxN1_PhIjoN5Z7OJPNCp2T4FjvoZWV_ZERglfk28EMHJ5iHH4Lkh&fn=w_1440",Ещё больше листов
-https://v.mover.uz/1LGh1Tef_h.mp4
-#EXTINF:-1 group-title="ИНФО" tvg-id="no_epg" tvg-logo="https://i.oneme.ru/i?r=BUFxtygYfQ8hp8NJRyp5v4T3BETEMryXrGR8SxN1_PhIjoN5Z7OJPNCp2T4FjvoZWV_ZERglfk28EMHJ5iHH4Lkh&fn=w_1440",t.me/community_content
-http://v.mover.uz/1LGh1Tef_h.mp4
 #EXTINF:0 group-title="Общие" tvg-id="146" tvg-logo="http://epg.one/img2/983.png" tvg-rec="7",Первый канал FHD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/YQQA7VC8267GXG75EM7QN79S/2402/index.m3u8
 #EXTINF:0 group-title="Общие" tvg-id="146" tvg-logo="http://epg.one/img2/983.png" tvg-rec="0",Первый канал HD orig
