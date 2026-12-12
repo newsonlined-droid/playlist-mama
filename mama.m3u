@@ -1,61 +1,74 @@
 #EXTM3U
-#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Центральные",Первый канал
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Первый канал
 #EXTVLCOPT:http-user-agent=ru.rt.video.player.hls.HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
-#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Центральные" tvg-logo="http://epg.it999.ru/img/711.png",Россия 1
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="http://epg.it999.ru/img/711.png",Россия 1
 #EXTVLCOPT:http-user-agent=ru.rt.video.player.hls.HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8
-#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Центральные",Россия 24
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Россия 24
 #EXTVLCOPT:http-user-agent=ru.rt.video.player.hls.HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA24/variant.m3u8
-#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Центральные",НТВ
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",НТВ
 #EXTVLCOPT:http-user-agent=ru.rt.video.player.hls.HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8
-#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Центральные",Пятый канал
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Пятый канал
 #EXTVLCOPT:http-user-agent=ru.rt.video.player.hls.HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8
-#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Центральные",Че
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Че
 #EXTVLCOPT:http-user-agent=ru.rt.video.player.hls.HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
-#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Центральные",РЕН ТВ
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РЕН ТВ
 #EXTVLCOPT:http-user-agent=ru.rt.video.player.hls.HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
-#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Центральные",Звезда
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Звезда
 #EXTVLCOPT:http-user-agent=ru.rt.video.player.hls.HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA/variant.m3u8
-#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Центральные",Мир
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Мир
 #EXTVLCOPT:http-user-agent=ru.rt.video.player.hls.HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR/variant.m3u8
-#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Центральные",Пятница
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Пятница
 #EXTVLCOPT:http-user-agent=ru.rt.video.player.hls.HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
-#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Центральные",ТНТ
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ТНТ
 #EXTVLCOPT:http-user-agent=ru.rt.video.player.hls.HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8
-#EXTINF:-1 group-title="Центральные",НТВ Хит
+#EXTINF:-1,НТВ Хит
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 OPR/115.0.0.0
 https://cdn.ntv.ru/th_hit/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 group-title="Центральные",НТВ Сериал
+#EXTINF:-1,НТВ Сериал
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 OPR/115.0.0.0
 https://cdn.ntv.ru/th_serial/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 group-title="Центральные",НТВ Право
+#EXTINF:-1,НТВ Право
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 OPR/115.0.0.0
 https://cdn.ntv.ru/th_pravo/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 group-title="Центральные",НТВ Стиль
+#EXTINF:-1,НТВ Стиль
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 OPR/115.0.0.0
 https://cdn.ntv.ru/th_style/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 group-title="Центральные",НТВ-Мир
+#EXTINF:-1,НТВ-Мир
 https://streaming.thestream.cyou/live/213.m3u8
-#EXTINF:-1 group-title="Познавательные",В мире животных
-http://stream.mcquack.net/241/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Познавательные",В мире животных (резерв)
-https://stream8.cinerama.uz/1404/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Познавательные",Моя Планета
-https://stream8.cinerama.uz/1247/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Познавательные",Живая Природа HD
-https://stream8.cinerama.uz/1411/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Познавательные",Живая Планета
-https://stream8.cinerama.uz/1250/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Познавательные" tvg-logo="https://pic.rtbcdn.ru/video/d8/14/d8145d9a9bbcd2c426c6ca2b3a5a7b87.jpg",4K Удивительные животные
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
-https://river-4-420.rtbcdn.ru/hls-vod/TmTX96yMxUBS4GG3WdKwqQ/1792314922/3304/0x5000c500e9d36635/80e76c2d86c74a98a6d49b3d3f5abf97.mp4.m3u8?i=3840x2160_11616
+#EXTINF:-1 tvg-id="2498" tvg-logo="http://epg.one/img2/2498.png",В мире животных HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2089/index.m3u8
+#EXTINF:-1 tvg-id="2498" tvg-logo="http://epg.one/img2/2498.png",В мире животных HD orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9048/index.m3u8
+#EXTINF:0 tvg-id="675" tvg-logo="http://epg.one/img2/675.png" tvg-rec="3",Моя Планета HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2090/index.m3u8
+#EXTINF:0 tvg-id="675" tvg-logo="http://epg.one/img2/675.png" tvg-rec="3",Моя Планета HD orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9050/index.m3u8
+#EXTINF:0 tvg-id="16" tvg-logo="http://epg.one/img2/16.png" tvg-rec="7",Доктор
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/512/index.m3u8
+#EXTINF:0 tvg-id="16" tvg-logo="http://epg.one/img2/16.png" tvg-rec="0",Доктор HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/20013/index.m3u8
+#EXTINF:0 tvg-id="16" tvg-logo="http://epg.one/img2/16.png" tvg-rec="3",Доктор orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9294/index.m3u8
+#EXTINF:0 tvg-id="520" tvg-logo="http://epg.one/img2/520.png" tvg-rec="7",Домашние Животные
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/158/index.m3u8
+#EXTINF:0 tvg-id="520" tvg-logo="http://epg.one/img2/520.png" tvg-rec="3",Домашние Животные orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9296/index.m3u8
+#EXTINF:0 tvg-id="2432" tvg-logo="http://epg.one/img2/2432.png" tvg-rec="3",Живая Планета
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2101/index.m3u8
+#EXTINF:0 tvg-id="2432" tvg-logo="http://epg.one/img2/2432.png" tvg-rec="3",Живая Планета orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9325/index.m3u8
+#EXTINF:0 tvg-id="2495" tvg-logo="http://epg.one/img2/2495.png" tvg-rec="3",Живая природа HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2074/index.m3u8
+#EXTINF:0 tvg-id="2495" tvg-logo="http://epg.one/img2/2495.png" tvg-rec="3",Живая природа HD orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9039/index.m3u8
