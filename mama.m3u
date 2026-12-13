@@ -1,321 +1,336 @@
-#EXTM3U
-#EXTINF:-1,Первый канал
+#EXTM3U x-tvg-url="http://epg.one"
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="ОСНОВНОЙ РАЗДЕЛ",Первый канал
+#EXTVLCOPT:http-user-agent=ru.rt.video.player.hls.HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
-#EXTINF:-1,Россия 1
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="http://epg.it999.ru/img/711.png" group-title="ОСНОВНОЙ РАЗДЕЛ",Россия 1
+#EXTVLCOPT:http-user-agent=ru.rt.video.player.hls.HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8
-#EXTINF:-1,Россия 24
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="ОСНОВНОЙ РАЗДЕЛ",Россия 24
+#EXTVLCOPT:http-user-agent=ru.rt.video.player.hls.HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA24/variant.m3u8
-#EXTINF:-1,НТВ
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="ОСНОВНОЙ РАЗДЕЛ",НТВ
+#EXTVLCOPT:http-user-agent=ru.rt.video.player.hls.HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8
-#EXTINF:-1,Пятый канал
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="ОСНОВНОЙ РАЗДЕЛ",Пятый канал
+#EXTVLCOPT:http-user-agent=ru.rt.video.player.hls.HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8
-#EXTINF:-1,Че
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="ОСНОВНОЙ РАЗДЕЛ",Че
+#EXTVLCOPT:http-user-agent=ru.rt.video.player.hls.HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
-#EXTINF:-1,РЕН ТВ
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="ОСНОВНОЙ РАЗДЕЛ",РЕН ТВ
+#EXTVLCOPT:http-user-agent=ru.rt.video.player.hls.HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
-#EXTINF:-1,Звезда
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="ОСНОВНОЙ РАЗДЕЛ",Звезда
+#EXTVLCOPT:http-user-agent=ru.rt.video.player.hls.HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA/variant.m3u8
-#EXTINF:-1,Мир
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="ОСНОВНОЙ РАЗДЕЛ",Мир
+#EXTVLCOPT:http-user-agent=ru.rt.video.player.hls.HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR/variant.m3u8
-#EXTINF:-1,Пятница
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="ОСНОВНОЙ РАЗДЕЛ",Пятница
+#EXTVLCOPT:http-user-agent=ru.rt.video.player.hls.HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
-#EXTINF:-1,ТНТ
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="ОСНОВНОЙ РАЗДЕЛ",ТНТ
+#EXTVLCOPT:http-user-agent=ru.rt.video.player.hls.HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8
-#EXTINF:-1,НТВ Хит
+#EXTINF:-1 group-title="ОСНОВНОЙ РАЗДЕЛ",НТВ Хит
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 OPR/115.0.0.0
 https://cdn.ntv.ru/th_hit/tracks-v1a1/playlist.m3u8
-#EXTINF:-1,НТВ Сериал
+#EXTINF:-1 group-title="ОСНОВНОЙ РАЗДЕЛ",НТВ Сериал
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 OPR/115.0.0.0
 https://cdn.ntv.ru/th_serial/tracks-v1a1/playlist.m3u8
-#EXTINF:-1,НТВ Право
+#EXTINF:-1 group-title="ОСНОВНОЙ РАЗДЕЛ",НТВ Право
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 OPR/115.0.0.0
 https://cdn.ntv.ru/th_pravo/tracks-v1a1/playlist.m3u8
-#EXTINF:-1,НТВ Стиль
+#EXTINF:-1 group-title="ОСНОВНОЙ РАЗДЕЛ",НТВ Стиль
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 OPR/115.0.0.0
 https://cdn.ntv.ru/th_style/tracks-v1a1/playlist.m3u8
-#EXTINF:-1,НТВ-Мир
+#EXTINF:-1 group-title="ОСНОВНОЙ РАЗДЕЛ",НТВ-Мир
 https://streaming.thestream.cyou/live/213.m3u8
-#EXTINF:-1,ЖИВИ! HD
+#EXTINF:0 tvg-id="113" tvg-logo="http://epg.one/img2/113.png" tvg-rec="0" group-title="ОСНОВНОЙ РАЗДЕЛ",ЖИВИ! HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/19252/index.m3u8
-#EXTINF:-1,Доктор
+#EXTINF:0 tvg-id="16" tvg-logo="http://epg.one/img2/16.png" tvg-rec="7" group-title="ОСНОВНОЙ РАЗДЕЛ",Доктор
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/512/index.m3u8
-#EXTINF:-1,Здоровое ТВ
+#EXTINF:0 tvg-id="2449" tvg-logo="http://epg.one/img2/2449.png" tvg-rec="7" group-title="ОСНОВНОЙ РАЗДЕЛ",Здоровое ТВ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2022/index.m3u8
-#EXTINF:-1,Психология
+#EXTINF:0 tvg-id="2450" tvg-logo="http://epg.one/img2/2450.png" tvg-rec="7" group-title="ОСНОВНОЙ РАЗДЕЛ",Психология
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2025/index.m3u8
-#EXTINF:-1,Наша Сибирь HD
+#EXTINF:0 tvg-id="4444" tvg-logo="http://epg.one/img2/4444.png" tvg-rec="3" group-title="ОСНОВНОЙ РАЗДЕЛ",Наша Сибирь HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/4003/index.m3u8
-#EXTINF:-1,Неизвестная Россия HD
+#EXTINF:0 tvg-id="9015" tvg-logo="http://epg.one/img2/9015.png" tvg-rec="0" group-title="ОСНОВНОЙ РАЗДЕЛ",Неизвестная Россия HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/16087/index.m3u8
-#EXTINF:-1,Океан HD
+#EXTINF:0 tvg-id="55" tvg-logo="http://epg.one/img2/55.png" tvg-rec="7" group-title="ОСНОВНОЙ РАЗДЕЛ",Океан HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/703/index.m3u8
-#EXTINF:-1,Моя Стихия
+#EXTINF:0 tvg-id="2028" tvg-logo="http://epg.one/img2/2028.png" tvg-rec="3" group-title="ОСНОВНОЙ РАЗДЕЛ",Моя Стихия
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9221/index.m3u8
-#EXTINF:-1,Загородный
+#EXTINF:0 tvg-id="2463" tvg-logo="http://epg.one/img2/2463.png" tvg-rec="3" group-title="ОСНОВНОЙ РАЗДЕЛ",Загородный
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2099/index.m3u8
-#EXTINF:-1,Загородная Жизнь
+#EXTINF:0 tvg-id="2298" tvg-logo="http://epg.one/img2/2298.png" tvg-rec="7" group-title="ОСНОВНОЙ РАЗДЕЛ",Загородная Жизнь
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/852/index.m3u8
-#EXTINF:-1,Усадьба
+#EXTINF:0 tvg-id="434" tvg-logo="http://epg.one/img2/434.png" tvg-rec="7" group-title="ОСНОВНОЙ РАЗДЕЛ",Усадьба
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/532/index.m3u8
-#EXTINF:-1,В мире животных HD
+#EXTINF:-1 tvg-id="2498" tvg-logo="http://epg.one/img2/2498.png" group-title="ОСНОВНОЙ РАЗДЕЛ",В мире животных HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2089/index.m3u8
-#EXTINF:-1,Моя Планета HD
+#EXTINF:0 tvg-id="675" tvg-logo="http://epg.one/img2/675.png" tvg-rec="3" group-title="ОСНОВНОЙ РАЗДЕЛ",Моя Планета HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2090/index.m3u8
-#EXTINF:-1,Домашние Животные
+#EXTINF:0 tvg-id="520" tvg-logo="http://epg.one/img2/520.png" tvg-rec="7" group-title="ОСНОВНОЙ РАЗДЕЛ",Домашние Животные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/158/index.m3u8
-#EXTINF:-1,Живая Планета
+#EXTINF:0 tvg-id="2432" tvg-logo="http://epg.one/img2/2432.png" tvg-rec="3" group-title="ОСНОВНОЙ РАЗДЕЛ",Живая Планета
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2101/index.m3u8
-#EXTINF:-1,Живая природа HD
+#EXTINF:0 tvg-id="2495" tvg-logo="http://epg.one/img2/2495.png" tvg-rec="3" group-title="ОСНОВНОЙ РАЗДЕЛ",Живая природа HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2074/index.m3u8
-#EXTINF:-1,Animal Planet
+#EXTINF:0 tvg-id="365" tvg-logo="http://epg.one/img2/365.png" tvg-rec="7" group-title="ОСНОВНОЙ РАЗДЕЛ",Animal Planet
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/137/index.m3u8
-#EXTINF:-1,National Geographic Wild
+#EXTINF:0 tvg-id="223" tvg-logo="http://epg.one/img2/223.png" tvg-rec="7" group-title="ОСНОВНОЙ РАЗДЕЛ",National Geographic Wild
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/133/index.m3u8
-#EXTINF:-1,Viju Nature
+#EXTINF:0 tvg-id="765" tvg-logo="http://epg.one/img2/765.png" tvg-rec="7" group-title="ОСНОВНОЙ РАЗДЕЛ",Viju Nature
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/161/index.m3u8
-#EXTINF:-1,Yosso TV Nature
+#EXTINF:0 tvg-id="8813" tvg-logo="http://epg.one/img2/8813.png" tvg-rec="0" group-title="ОСНОВНОЙ РАЗДЕЛ",Yosso TV Nature
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/31618/index.m3u8
-#EXTINF:-1,Зоо ТВ
+#EXTINF:0 tvg-id="2431" tvg-logo="http://epg.one/img2/2431.png" tvg-rec="3" group-title="ОСНОВНОЙ РАЗДЕЛ",Зоо ТВ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2100/index.m3u8
-#EXTINF:-1,Зоопарк
+#EXTINF:0 tvg-id="367" tvg-logo="http://epg.one/img2/367.png" tvg-rec="7" group-title="ОСНОВНОЙ РАЗДЕЛ",Зоопарк
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/731/index.m3u8
-#EXTINF:-1,Лапки Live HD
+#EXTINF:0 tvg-id="9093" tvg-logo="http://epg.one/img2/9093.png" tvg-rec="7" group-title="ОСНОВНОЙ РАЗДЕЛ",Лапки Live HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2028/index.m3u8
-#EXTINF:-1,Пёс и Ко
+#EXTINF:0 tvg-id="2434" tvg-logo="http://epg.one/img2/2434.png" tvg-rec="3" group-title="ОСНОВНОЙ РАЗДЕЛ",Пёс и Ко
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2123/index.m3u8
-#EXTINF:-1,Дикий
+#EXTINF:0 tvg-id="2283" tvg-logo="http://epg.one/img2/2283.png" tvg-rec="7" group-title="ОСНОВНОЙ РАЗДЕЛ",Дикий
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/847/index.m3u8
-#EXTINF:-1,Дикая охота HD
+#EXTINF:0 tvg-id="2483" tvg-logo="http://epg.one/img2/2483.png" tvg-rec="7" group-title="ОСНОВНОЙ РАЗДЕЛ",Дикая охота HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2004/index.m3u8
-#EXTINF:-1,Дикая рыбалка HD
+#EXTINF:0 tvg-id="2484" tvg-logo="http://epg.one/img2/2484.png" tvg-rec="7" group-title="ОСНОВНОЙ РАЗДЕЛ",Дикая рыбалка HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2005/index.m3u8
-#EXTINF:-1,Охота и рыбалка
+#EXTINF:0 tvg-id="2419" tvg-logo="http://epg.one/img2/2419.png" tvg-rec="7" group-title="ОСНОВНОЙ РАЗДЕЛ",Охота и рыбалка
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2019/index.m3u8
-#EXTINF:-1,Охотник и Рыболов HD
+#EXTINF:0 tvg-id="1681" tvg-logo="http://epg.one/img2/1681.png" tvg-rec="7" group-title="ОСНОВНОЙ РАЗДЕЛ",Охотник и Рыболов HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/917/index.m3u8
-#EXTINF:-1,Диалоги о рыбалке HD
+#EXTINF:0 tvg-id="2627" tvg-logo="http://epg.one/img2/2627.png" tvg-rec="3" group-title="ОСНОВНОЙ РАЗДЕЛ",Диалоги о рыбалке HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2394/index.m3u8
-#EXTINF:-1,VF Охота
+#EXTINF:0 tvg-id="5992" tvg-logo="http://epg.one/img2/5992.png" tvg-rec="0" group-title="ОСНОВНОЙ РАЗДЕЛ",VF Охота
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15513/index.m3u8
-#EXTINF:-1,VF Рыбалка
+#EXTINF:0 tvg-id="6124" tvg-logo="http://epg.one/img2/6124.png" tvg-rec="0" group-title="ОСНОВНОЙ РАЗДЕЛ",VF Рыбалка
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/16138/index.m3u8
-#EXTINF:-1,Экоспаскоми (Коми)
+#EXTINF:0 tvg-id="9052" tvg-logo="http://epg.one/img2/9052.png" tvg-rec="0" group-title="ОСНОВНОЙ РАЗДЕЛ",Экоспаскоми (Коми)
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/17018/index.m3u8
-#EXTINF:-1,CineMan Фитнес
+#EXTINF:0 tvg-id="8753" tvg-logo="http://epg.one/img2/8753.png" tvg-rec="0" group-title="ОСНОВНОЙ РАЗДЕЛ",CineMan Фитнес
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/31629/index.m3u8
-#EXTINF:-1,Первый Вегетарианский
+#EXTINF:0 tvg-id="2292" tvg-logo="http://epg.one/img2/2292.png" tvg-rec="7" group-title="ОСНОВНОЙ РАЗДЕЛ",Первый Вегетарианский
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/833/index.m3u8
-#EXTINF:-1,Ностальгия
+#EXTINF:0 tvg-id="783" tvg-logo="http://epg.one/img2/783.png" tvg-rec="7" group-title="РЕТРО ФИЛЬМЫ",Ностальгия
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/102/index.m3u8
-#EXTINF:-1,Ретро
+#EXTINF:0 tvg-id="2402" tvg-logo="http://epg.one/img2/2402.png" tvg-rec="7" group-title="РЕТРО ФИЛЬМЫ",Ретро
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2018/index.m3u8
-#EXTINF:-1,Время
+#EXTINF:0 tvg-id="669" tvg-logo="http://epg.one/img2/669.png" tvg-rec="7" group-title="РЕТРО ФИЛЬМЫ",Время
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/552/index.m3u8
-#EXTINF:-1,StrahTV Назад в 90-e
+#EXTINF:0 tvg-id="4733" tvg-logo="http://epg.one/img2/4733.png" tvg-rec="7" group-title="РЕТРО ФИЛЬМЫ",StrahTV Назад в 90-e
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/11067/index.m3u8
-#EXTINF:-1,VF Привет из 90х
+#EXTINF:0 tvg-id="6154" tvg-logo="http://epg.one/img2/6154.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",VF Привет из 90х
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/17011/index.m3u8
-#EXTINF:-1,Госфильмофонд. Машина времени HD
+#EXTINF:0 tvg-id="11344" tvg-logo="http://epg.one/img2/11344.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",Госфильмофонд. Машина времени HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/31929/index.m3u8
-#EXTINF:-1,Советская киноклассика HD
+#EXTINF:0 tvg-id="9002" tvg-logo="http://epg.one/img2/9002.png" tvg-rec="3" group-title="РЕТРО ФИЛЬМЫ",Советская киноклассика HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2146/index.m3u8
-#EXTINF:-1,Мосфильм. Золотая коллекция
+#EXTINF:0 tvg-id="3357" tvg-logo="http://epg.one/img2/3357.png" tvg-rec="3" group-title="РЕТРО ФИЛЬМЫ",Мосфильм. Золотая коллекция
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/6392/index.m3u8
-#EXTINF:-1,VF Мосфильм
+#EXTINF:0 tvg-id="4667" tvg-logo="http://epg.one/img2/4667.png" tvg-rec="7" group-title="РЕТРО ФИЛЬМЫ",VF Мосфильм
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/10084/index.m3u8
-#EXTINF:-1,VF Ленфильм
+#EXTINF:0 tvg-id="6325" tvg-logo="http://epg.one/img2/6325.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",VF Ленфильм
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/18121/index.m3u8
-#EXTINF:-1,VF Киностудия им. Горького
+#EXTINF:0 tvg-id="6326" tvg-logo="http://epg.one/img2/6326.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",VF Киностудия им. Горького
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/18122/index.m3u8
-#EXTINF:-1,VF Одесская киностудия
+#EXTINF:0 tvg-id="6324" tvg-logo="http://epg.one/img2/6324.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",VF Одесская киностудия
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/18120/index.m3u8
-#EXTINF:-1,VF Беларусьфильм
+#EXTINF:0 tvg-id="6329" tvg-logo="http://epg.one/img2/6329.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",VF Беларусьфильм
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/18125/index.m3u8
-#EXTINF:-1,VF Рижская киностудия
+#EXTINF:0 tvg-id="6327" tvg-logo="http://epg.one/img2/6327.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",VF Рижская киностудия
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/18123/index.m3u8
-#EXTINF:-1,VF Свердловская киностудия
+#EXTINF:0 tvg-id="6328" tvg-logo="http://epg.one/img2/6328.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",VF Свердловская киностудия
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/18124/index.m3u8
-#EXTINF:-1,BCU СССР HD
+#EXTINF:0 tvg-id="4747" tvg-logo="http://epg.one/img2/4747.png" tvg-rec="7" group-title="РЕТРО ФИЛЬМЫ",BCU СССР HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/11026/index.m3u8
-#EXTINF:-1,PG USSR HD
+#EXTINF:0 tvg-id="4727" tvg-logo="http://epg.one/img2/4727.png" tvg-rec="7" group-title="РЕТРО ФИЛЬМЫ",PG USSR HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/11102/index.m3u8
-#EXTINF:-1,StrahTV СССР
+#EXTINF:0 tvg-id="4695" tvg-logo="http://epg.one/img2/4695.png" tvg-rec="7" group-title="РЕТРО ФИЛЬМЫ",StrahTV СССР
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/11061/index.m3u8
-#EXTINF:-1,TOP USSR HD
+#EXTINF:0 tvg-id="5117" tvg-logo="http://epg.one/img2/5117.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",TOP USSR HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/13005/index.m3u8
-#EXTINF:-1,VeleS СССР
+#EXTINF:0 tvg-id="8765" tvg-logo="http://epg.one/img2/8765.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",VeleS СССР
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/31643/index.m3u8
-#EXTINF:-1,VF Фильмы СССР
+#EXTINF:0 tvg-id="4670" tvg-logo="http://epg.one/img2/4670.png" tvg-rec="7" group-title="РЕТРО ФИЛЬМЫ",VF Фильмы СССР
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/10085/index.m3u8
-#EXTINF:-1,Yosso TV Советские Фильмы
+#EXTINF:0 tvg-id="5361" tvg-logo="http://epg.one/img2/5361.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",Yosso TV Советские Фильмы
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/14175/index.m3u8
-#EXTINF:-1,MM USSR Комедия HD
+#EXTINF:0 tvg-id="5132" tvg-logo="http://epg.one/img2/5132.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",MM USSR Комедия HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/13019/index.m3u8
-#EXTINF:-1,MM USSR Драма HD
+#EXTINF:0 tvg-id="8001" tvg-logo="http://epg.one/img2/8001.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",MM USSR Драма HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/13022/index.m3u8
-#EXTINF:-1,MM USSR Детектив HD
+#EXTINF:0 tvg-id="5209" tvg-logo="http://epg.one/img2/5209.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",MM USSR Детектив HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/13096/index.m3u8
-#EXTINF:-1,MM USSR Приключения HD
+#EXTINF:0 tvg-id="5570" tvg-logo="http://epg.one/img2/5570.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",MM USSR Приключения HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/13060/index.m3u8
-#EXTINF:-1,MM USSR Сказки HD
+#EXTINF:0 tvg-id="5134" tvg-logo="http://epg.one/img2/5134.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",MM USSR Сказки HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/13021/index.m3u8
-#EXTINF:-1,MM USSR 1941-1945 HD
+#EXTINF:0 tvg-id="5131" tvg-logo="http://epg.one/img2/5131.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",MM USSR 1941-1945 HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/13018/index.m3u8
-#EXTINF:-1,BCU Russia 90s HD
+#EXTINF:0 tvg-id="8769" tvg-logo="http://epg.one/img2/8769.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",BCU Russia 90s HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/31658/index.m3u8
-#EXTINF:-1,TOP 80 S HD
+#EXTINF:0 tvg-id="5114" tvg-logo="http://epg.one/img2/5114.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",TOP 80 S HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/13002/index.m3u8
-#EXTINF:-1,MM Крутые 90-е HD
+#EXTINF:0 tvg-id="5153" tvg-logo="http://epg.one/img2/5153.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",MM Крутые 90-е HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/13040/index.m3u8
-#EXTINF:-1,MM OldSchool HD
+#EXTINF:0 tvg-id="6842" tvg-logo="http://epg.one/img2/6842.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",MM OldSchool HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/19413/index.m3u8
-#EXTINF:-1,VHS-ка HD
+#EXTINF:0 tvg-id="9065" tvg-logo="http://epg.one/img2/9065.png" tvg-rec="3" group-title="РЕТРО ФИЛЬМЫ",VHS-ка HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/5006/index.m3u8
-#EXTINF:-1,VHS-ка Русское кино HD
+#EXTINF:0 tvg-id="11507" tvg-logo="http://epg.one/img2/11507.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",VHS-ка Русское кино HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/31925/index.m3u8
-#EXTINF:-1,VHS-ка Сериал HD
+#EXTINF:0 tvg-id="11345" tvg-logo="http://epg.one/img2/11345.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",VHS-ка Сериал HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/31931/index.m3u8
-#EXTINF:-1,CineMan VHS
+#EXTINF:0 tvg-id="4690" tvg-logo="http://epg.one/img2/4690.png" tvg-rec="7" group-title="РЕТРО ФИЛЬМЫ",CineMan VHS
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/11012/index.m3u8
-#EXTINF:-1,PG VHS HD
+#EXTINF:0 tvg-id="5462" tvg-logo="http://epg.one/img2/5462.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",PG VHS HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15000/index.m3u8
-#EXTINF:-1,StrahTV VHS HD
+#EXTINF:0 tvg-id="4776" tvg-logo="http://epg.one/img2/4776.png" tvg-rec="7" group-title="РЕТРО ФИЛЬМЫ",StrahTV VHS HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/11059/index.m3u8
-#EXTINF:-1,VF VHS MIX
+#EXTINF:0 tvg-id="4600" tvg-logo="http://epg.one/img2/4600.png" tvg-rec="7" group-title="РЕТРО ФИЛЬМЫ",VF VHS MIX
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/10009/index.m3u8
-#EXTINF:-1,Yosso TV VHS
+#EXTINF:0 tvg-id="5359" tvg-logo="http://epg.one/img2/5359.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",Yosso TV VHS
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/14172/index.m3u8
-#EXTINF:-1,VF Мультфильмы СССР
+#EXTINF:0 tvg-id="4668" tvg-logo="http://epg.one/img2/4668.png" tvg-rec="7" group-title="РЕТРО ФИЛЬМЫ",VF Мультфильмы СССР
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/10086/index.m3u8
-#EXTINF:-1,Триколор Советские мультфильмы
+#EXTINF:0 tvg-id="6362" tvg-logo="http://epg.one/img2/6362.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",Триколор Советские мультфильмы
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BQETB7GS453AKA/18135/index.m3u8
-#EXTINF:-1,MM USSR Мультфильм HD
+#EXTINF:0 tvg-id="5133" tvg-logo="http://epg.one/img2/5133.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",MM USSR Мультфильм HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/13020/index.m3u8
-#EXTINF:-1,Venera.TV Воскресное утро 90х
+#EXTINF:0 tvg-id="11554" tvg-logo="http://epg.one/img2/11554.png" tvg-rec="0" group-title="РЕТРО ФИЛЬМЫ",Venera.TV Воскресное утро 90х
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/30152/index.m3u8
-#EXTINF:-1,Мелодии и ритмы зарубежной эстрады
+#EXTINF:0 tvg-id="6212" tvg-logo="http://epg.one/img2/6212.png" tvg-rec="0" group-title="РЕТРО КЛИПЫ",Мелодии и ритмы зарубежной эстрады
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BQETB7GS453AKA/17057/index.m3u8
-#EXTINF:-1,VF Легенды Ретро ФМ
+#EXTINF:0 tvg-id="7573" tvg-logo="http://epg.one/img2/7573.png" tvg-rec="7" group-title="РЕТРО КЛИПЫ",VF Легенды Ретро ФМ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/10067/index.m3u8
-#EXTINF:-1,MTV 80s
+#EXTINF:0 tvg-rec="0" group-title="РЕТРО КЛИПЫ",MTV 80s
 http://6f70ea18.ucomist.net/iptv/LXR64TCVBF7RZS3WAXVK7YQ3/31558/index.m3u8
-#EXTINF:-1,MTV 90s
+#EXTINF:0 tvg-rec="3" group-title="РЕТРО КЛИПЫ",MTV 90s
 http://6f70ea18.ucomist.net/iptv/LXR64TCVBF7RZS3WAXVK7YQ3/1038/index.m3u8
-#EXTINF:-1,MTV Classic
+#EXTINF:0 tvg-id="6426" tvg-logo="http://epg.one/img2/6426.png" tvg-rec="0" group-title="РЕТРО КЛИПЫ",MTV Classic
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/19148/index.m3u8
-#EXTINF:-1,Bridge Classic
+#EXTINF:0 tvg-id="4373" tvg-logo="http://epg.one/img2/4373.png" tvg-rec="0" group-title="РЕТРО КЛИПЫ",Bridge Classic
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/32113/index.m3u8
-#EXTINF:-1,Bridge Шлягер
+#EXTINF:0 tvg-id="4621" tvg-logo="http://epg.one/img2/4621.png" tvg-rec="0" group-title="РЕТРО КЛИПЫ",Bridge Шлягер
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/10038/index.m3u8
-#EXTINF:-1,VeleS Магнитофон
+#EXTINF:0 tvg-id="8808" tvg-logo="http://epg.one/img2/8808.png" tvg-rec="0" group-title="РЕТРО КЛИПЫ",VeleS Магнитофон
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/31645/index.m3u8
-#EXTINF:-1,Ностальгия orig
+#EXTINF:0 tvg-id="783" tvg-logo="http://epg.one/img2/783.png" tvg-rec="3" group-title="РЕЗЕРВ",Ностальгия orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9106/index.m3u8
-#EXTINF:-1,Ретро orig
+#EXTINF:0 tvg-id="2402" tvg-logo="http://epg.one/img2/2402.png" tvg-rec="3" group-title="РЕЗЕРВ",Ретро orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9152/index.m3u8
-#EXTINF:-1,Время orig
+#EXTINF:0 tvg-id="669" tvg-logo="http://epg.one/img2/669.png" tvg-rec="3" group-title="РЕЗЕРВ",Время orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9298/index.m3u8
-#EXTINF:-1,Мосфильм. Золотая коллекция HD
+#EXTINF:0 tvg-id="3357" tvg-logo="http://epg.one/img2/3357.png" tvg-rec="0" group-title="РЕЗЕРВ",Мосфильм. Золотая коллекция HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/7347/index.m3u8
-#EXTINF:-1,Мосфильм. Золотая коллекция +4 HD
+#EXTINF:0 tvg-id="17022" tvg-logo="http://epg.one/img2/17022.png" tvg-rec="0" group-title="РЕЗЕРВ",Мосфильм. Золотая коллекция +4 HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/17022/index.m3u8
-#EXTINF:-1,Мосфильм. Золотая коллекция orig
+#EXTINF:0 tvg-id="3357" tvg-logo="http://epg.one/img2/3357.png" tvg-rec="3" group-title="РЕЗЕРВ",Мосфильм. Золотая коллекция orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9156/index.m3u8
-#EXTINF:-1,BOX СССР 4K
+#EXTINF:0 tvg-id="9300" tvg-logo="http://epg.one/img2/9300.png" tvg-rec="0" group-title="РЕЗЕРВ",BOX СССР 4K
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/31625/index.m3u8
-#EXTINF:-1,Yosso TV Советские Фильмы 4K
+#EXTINF:0 tvg-id="7158" tvg-logo="http://epg.one/img2/7158.png" tvg-rec="0" group-title="РЕЗЕРВ",Yosso TV Советские Фильмы 4K
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/19435/index.m3u8
-#EXTINF:-1,Venera.TV Советская классика 4K
+#EXTINF:0 tvg-id="11600" tvg-logo="http://epg.one/img2/11600.png" tvg-rec="0" group-title="РЕЗЕРВ",Venera.TV Советская классика 4K
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/30151/index.m3u8
-#EXTINF:-1,CineMan OLD 4K
+#EXTINF:0 tvg-id="12025" tvg-logo="http://epg.one/img2/12025.png" tvg-rec="0" group-title="РЕЗЕРВ",CineMan OLD 4K
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/32227/index.m3u8
-#EXTINF:-1,Liberty XX Век 4K
+#EXTINF:0 tvg-id="7941" tvg-logo="http://epg.one/img2/7941.png" tvg-rec="0" group-title="РЕЗЕРВ",Liberty XX Век 4K
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/20173/index.m3u8
-#EXTINF:-1,Liberty Легенда 4K
+#EXTINF:0 tvg-id="6731" tvg-logo="http://epg.one/img2/6731.png" tvg-rec="0" group-title="РЕЗЕРВ",Liberty Легенда 4K
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/19308/index.m3u8
-#EXTINF:-1,Bridge Classic orig
+#EXTINF:0 tvg-id="4373" tvg-logo="http://epg.one/img2/4373.png" tvg-rec="3" group-title="РЕЗЕРВ",Bridge Classic orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9259/index.m3u8
-#EXTINF:-1,Animal Planet HD
+#EXTINF:0 tvg-id="365" tvg-logo="http://epg.one/img2/365.png" tvg-rec="7" group-title="РЕЗЕРВ",Animal Planet HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/218/index.m3u8
-#EXTINF:-1,National Geographic Wild FHD
+#EXTINF:0 tvg-id="223" tvg-logo="http://epg.one/img2/223.png" tvg-rec="3" group-title="РЕЗЕРВ",National Geographic Wild FHD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2415/index.m3u8
-#EXTINF:-1,National Geographic Wild HD
+#EXTINF:0 tvg-id="223" tvg-logo="http://epg.one/img2/223.png" tvg-rec="3" group-title="РЕЗЕРВ",National Geographic Wild HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2067/index.m3u8
-#EXTINF:-1,National Geographic Wild HD orig
+#EXTINF:0 tvg-id="223" tvg-logo="http://epg.one/img2/223.png" tvg-rec="0" group-title="РЕЗЕРВ",National Geographic Wild HD orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/32096/index.m3u8
-#EXTINF:-1,National Geographic Wild orig
+#EXTINF:0 tvg-id="223" tvg-logo="http://epg.one/img2/223.png" tvg-rec="3" group-title="РЕЗЕРВ",National Geographic Wild orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9264/index.m3u8
-#EXTINF:-1,Viju Nature HD
+#EXTINF:0 tvg-id="765" tvg-logo="http://epg.one/img2/765.png" tvg-rec="0" group-title="РЕЗЕРВ",Viju Nature HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15225/index.m3u8
-#EXTINF:-1,Viju Nature orig
+#EXTINF:0 tvg-id="765" tvg-logo="http://epg.one/img2/765.png" tvg-rec="3" group-title="РЕЗЕРВ",Viju Nature orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9295/index.m3u8
-#EXTINF:-1,Зоо ТВ orig
+#EXTINF:0 tvg-id="2431" tvg-logo="http://epg.one/img2/2431.png" tvg-rec="3" group-title="РЕЗЕРВ",Зоо ТВ orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9324/index.m3u8
-#EXTINF:-1,Zоопарк HD
+#EXTINF:0 tvg-id="367" tvg-logo="http://epg.one/img2/367.png" tvg-rec="3" group-title="РЕЗЕРВ",Zоопарк HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BQETB7GS453AKA/9097/index.m3u8
-#EXTINF:-1,Zоопарк orig
+#EXTINF:0 tvg-id="367" tvg-logo="http://epg.one/img2/367.png" tvg-rec="3" group-title="РЕЗЕРВ",Zоопарк orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BQETB7GS453AKA/9276/index.m3u8
-#EXTINF:-1,Зоопарк orig
+#EXTINF:0 tvg-id="367" tvg-logo="http://epg.one/img2/367.png" tvg-rec="3" group-title="РЕЗЕРВ",Зоопарк orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9276/index.m3u8
-#EXTINF:-1,Зоопарк HD
+#EXTINF:0 tvg-id="367" tvg-logo="http://epg.one/img2/367.png" tvg-rec="3" group-title="РЕЗЕРВ",Зоопарк HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9097/index.m3u8
-#EXTINF:-1,Моя Планета
+#EXTINF:0 tvg-id="675" tvg-logo="http://epg.one/img2/675.png" tvg-rec="7" group-title="РЕЗЕРВ",Моя Планета
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/117/index.m3u8
-#EXTINF:-1,Моя Планета orig
+#EXTINF:0 tvg-id="675" tvg-logo="http://epg.one/img2/675.png" tvg-rec="3" group-title="РЕЗЕРВ",Моя Планета orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9300/index.m3u8
-#EXTINF:-1,Дикий orig
+#EXTINF:0 tvg-id="2283" tvg-logo="http://epg.one/img2/2283.png" tvg-rec="3" group-title="РЕЗЕРВ",Дикий orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9282/index.m3u8
-#EXTINF:-1,Дикая охота HD orig
+#EXTINF:0 tvg-id="2483" tvg-logo="http://epg.one/img2/2483.png" tvg-rec="3" group-title="РЕЗЕРВ",Дикая охота HD orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9081/index.m3u8
-#EXTINF:-1,Дикая рыбалка HD orig
+#EXTINF:0 tvg-id="2484" tvg-logo="http://epg.one/img2/2484.png" tvg-rec="3" group-title="РЕЗЕРВ",Дикая рыбалка HD orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9082/index.m3u8
-#EXTINF:-1,Охота и рыбалка orig
+#EXTINF:0 tvg-id="2419" tvg-logo="http://epg.one/img2/2419.png" tvg-rec="3" group-title="РЕЗЕРВ",Охота и рыбалка orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9284/index.m3u8
-#EXTINF:-1,Охотник и Рыболов HD orig
+#EXTINF:0 tvg-id="1681" tvg-logo="http://epg.one/img2/1681.png" tvg-rec="3" group-title="РЕЗЕРВ",Охотник и Рыболов HD orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9043/index.m3u8
-#EXTINF:-1,Диалоги о рыбалке
+#EXTINF:0 tvg-rec="3" group-title="РЕЗЕРВ",Диалоги о рыбалке
 http://6f70ea18.ucomist.net/iptv/LXR64TCVBF7RZS3WAXVK7YQ3/2394/index.m3u8
-#EXTINF:-1,Океан
+#EXTINF:0 tvg-rec="7" group-title="РЕЗЕРВ",Океан
 http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/703/index.m3u8
-#EXTINF:-1,Моя Стихия HD
+#EXTINF:0 tvg-id="2028" tvg-logo="http://epg.one/img2/2028.png" tvg-rec="0" group-title="РЕЗЕРВ",Моя Стихия HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/7349/index.m3u8
-#EXTINF:-1,Наша Сибирь 4K
+#EXTINF:0 tvg-id="2746" tvg-logo="http://epg.one/img2/2746.png" tvg-rec="3" group-title="РЕЗЕРВ",Наша Сибирь 4K
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9330/index.m3u8
-#EXTINF:-1,Наша Сибирь HD orig
+#EXTINF:0 tvg-id="4444" tvg-logo="http://epg.one/img2/4444.png" tvg-rec="0" group-title="РЕЗЕРВ",Наша Сибирь HD orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15145/index.m3u8
-#EXTINF:-1,НТВ Неизвестная Россия HD
+#EXTINF:0 tvg-rec="0" group-title="РЕЗЕРВ",НТВ Неизвестная Россия HD
 http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/16087/index.m3u8
-#EXTINF:-1,Загородный orig
+#EXTINF:0 tvg-id="2463" tvg-logo="http://epg.one/img2/2463.png" tvg-rec="3" group-title="РЕЗЕРВ",Загородный orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9212/index.m3u8
-#EXTINF:-1,Загородный int HD
+#EXTINF:0 tvg-id="2513" tvg-logo="http://epg.one/img2/2513.png" tvg-rec="3" group-title="РЕЗЕРВ",Загородный int HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2124/index.m3u8
-#EXTINF:-1,Загородный int HD orig
+#EXTINF:0 tvg-id="2513" tvg-logo="http://epg.one/img2/2513.png" tvg-rec="3" group-title="РЕЗЕРВ",Загородный int HD orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9268/index.m3u8
-#EXTINF:-1,Загородная Жизнь orig
+#EXTINF:0 tvg-id="2298" tvg-logo="http://epg.one/img2/2298.png" tvg-rec="3" group-title="РЕЗЕРВ",Загородная Жизнь orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9319/index.m3u8
-#EXTINF:-1,Усадьба HD
+#EXTINF:0 tvg-id="434" tvg-logo="http://epg.one/img2/434.png" tvg-rec="0" group-title="РЕЗЕРВ",Усадьба HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9071/index.m3u8
-#EXTINF:-1,Усадьба orig
+#EXTINF:0 tvg-id="434" tvg-logo="http://epg.one/img2/434.png" tvg-rec="3" group-title="РЕЗЕРВ",Усадьба orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9279/index.m3u8
-#EXTINF:-1,ЖИВИ! orig
+#EXTINF:0 tvg-id="113" tvg-logo="http://epg.one/img2/113.png" tvg-rec="3" group-title="РЕЗЕРВ",ЖИВИ! orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9164/index.m3u8
-#EXTINF:-1,Первый Вегетарианский orig
+#EXTINF:0 tvg-id="2292" tvg-logo="http://epg.one/img2/2292.png" tvg-rec="3" group-title="РЕЗЕРВ",Первый Вегетарианский orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9320/index.m3u8
-#EXTINF:-1,Психология orig
+#EXTINF:0 tvg-id="2450" tvg-logo="http://epg.one/img2/2450.png" tvg-rec="3" group-title="РЕЗЕРВ",Психология orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9114/index.m3u8
-#EXTINF:-1,Здоровое ТВ orig
+#EXTINF:0 tvg-id="2449" tvg-logo="http://epg.one/img2/2449.png" tvg-rec="3" group-title="РЕЗЕРВ",Здоровое ТВ orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9113/index.m3u8
-#EXTINF:-1,В мире животных HD orig
+#EXTINF:-1 tvg-id="2498" tvg-logo="http://epg.one/img2/2498.png" group-title="РЕЗЕРВ",В мире животных HD orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9048/index.m3u8
-#EXTINF:-1,Моя Планета HD orig
+#EXTINF:0 tvg-id="675" tvg-logo="http://epg.one/img2/675.png" tvg-rec="3" group-title="РЕЗЕРВ",Моя Планета HD orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9050/index.m3u8
-#EXTINF:-1,Доктор HD
+#EXTINF:0 tvg-id="16" tvg-logo="http://epg.one/img2/16.png" tvg-rec="0" group-title="РЕЗЕРВ",Доктор HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/20013/index.m3u8
-#EXTINF:-1,Доктор orig
+#EXTINF:0 tvg-id="16" tvg-logo="http://epg.one/img2/16.png" tvg-rec="3" group-title="РЕЗЕРВ",Доктор orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9294/index.m3u8
-#EXTINF:-1,Домашние Животные orig
+#EXTINF:0 tvg-id="520" tvg-logo="http://epg.one/img2/520.png" tvg-rec="3" group-title="РЕЗЕРВ",Домашние Животные orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9296/index.m3u8
-#EXTINF:-1,Живая Планета orig
+#EXTINF:0 tvg-id="2432" tvg-logo="http://epg.one/img2/2432.png" tvg-rec="3" group-title="РЕЗЕРВ",Живая Планета orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9325/index.m3u8
-#EXTINF:-1,Живая природа HD orig
+#EXTINF:0 tvg-id="2495" tvg-logo="http://epg.one/img2/2495.png" tvg-rec="3" group-title="РЕЗЕРВ",Живая природа HD orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9039/index.m3u8
-#EXTINF:-1,ЖИВИ!
+#EXTINF:0 tvg-id="113" tvg-logo="http://epg.one/img2/113.png" tvg-rec="7" group-title="РЕЗЕРВ",ЖИВИ!
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/738/index.m3u8
-#EXTINF:-1,Живи Активно HD
+#EXTINF:0 tvg-id="5881" tvg-logo="http://epg.one/img2/5881.png" tvg-rec="0" group-title="РЕЗЕРВ",Живи Активно HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15143/index.m3u8
