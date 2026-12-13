@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U x-tvg-url="http://epg.one"
 #EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Первый канал
 #EXTVLCOPT:http-user-agent=ru.rt.video.player.hls.HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
@@ -46,14 +46,82 @@ https://cdn.ntv.ru/th_pravo/tracks-v1a1/playlist.m3u8
 https://cdn.ntv.ru/th_style/tracks-v1a1/playlist.m3u8
 #EXTINF:-1,НТВ-Мир
 https://streaming.thestream.cyou/live/213.m3u8
-#EXTINF:-1 tvg-id="2498" tvg-logo="http://epg.one/img2/2498.png",В мире животных HD
+#EXTINF:0 tvg-id="367" tvg-logo="http://epg.one/img2/367.png" tvg-rec="3",Zоопарк HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BQETB7GS453AKA/9097/index.m3u8
+#EXTINF:0 tvg-id="2463" tvg-logo="http://epg.one/img2/2463.png" tvg-rec="3",Загородный
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2099/index.m3u8
+#EXTINF:0 tvg-id="2463" tvg-logo="http://epg.one/img2/2463.png" tvg-rec="3",Загородный orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9212/index.m3u8
+#EXTINF:0 tvg-id="2449" tvg-logo="http://epg.one/img2/2449.png" tvg-rec="7",Здоровое ТВ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2022/index.m3u8
+#EXTINF:0 tvg-id="2449" tvg-logo="http://epg.one/img2/2449.png" tvg-rec="3",Здоровое ТВ orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9113/index.m3u8
+#EXTINF:0 tvg-id="2450" tvg-logo="http://epg.one/img2/2450.png" tvg-rec="7",Психология
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2025/index.m3u8
+#EXTINF:0 tvg-id="2450" tvg-logo="http://epg.one/img2/2450.png" tvg-rec="3",Психология orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9114/index.m3u8
+#EXTINF:0 tvg-id="9052" tvg-logo="http://epg.one/img2/9052.png" tvg-rec="0",Экоспаскоми (Коми)
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/17018/index.m3u8
+#EXTINF:0 tvg-id="8753" tvg-logo="http://epg.one/img2/8753.png" tvg-rec="0",CineMan Фитнес
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/31629/index.m3u8
+#EXTINF:0 tvg-id="5881" tvg-logo="http://epg.one/img2/5881.png" tvg-rec="0",Живи Активно HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15143/index.m3u8
+#EXTINF:0 tvg-id="113" tvg-logo="http://epg.one/img2/113.png" tvg-rec="7",ЖИВИ!
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/738/index.m3u8
+#EXTINF:0 tvg-id="113" tvg-logo="http://epg.one/img2/113.png" tvg-rec="3",ЖИВИ! orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9164/index.m3u8
+#EXTINF:0 tvg-id="1679" tvg-logo="http://epg.one/img2/1679.png" tvg-rec="3",Конный Мир orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BQETB7GS453AKA/9055/index.m3u8
+#EXTINF:0 tvg-id="365" tvg-logo="http://epg.one/img2/365.png" tvg-rec="7",Animal Planet
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/137/index.m3u8
+#EXTINF:0 tvg-id="365" tvg-logo="http://epg.one/img2/365.png" tvg-rec="7",Animal Planet HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/218/index.m3u8
+#EXTINF:0 tvg-id="223" tvg-logo="http://epg.one/img2/223.png" tvg-rec="7",National Geographic Wild
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/133/index.m3u8
+#EXTINF:0 tvg-id="223" tvg-logo="http://epg.one/img2/223.png" tvg-rec="3",National Geographic Wild FHD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2415/index.m3u8
+#EXTINF:0 tvg-id="223" tvg-logo="http://epg.one/img2/223.png" tvg-rec="3",National Geographic Wild HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2067/index.m3u8
+#EXTINF:0 tvg-id="223" tvg-logo="http://epg.one/img2/223.png" tvg-rec="0",National Geographic Wild HD orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/32096/index.m3u8
+#EXTINF:0 tvg-id="223" tvg-logo="http://epg.one/img2/223.png" tvg-rec="3",National Geographic Wild orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9264/index.m3u8
+#EXTINF:0 tvg-id="5992" tvg-logo="http://epg.one/img2/5992.png" tvg-rec="0",VF Охота
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15513/index.m3u8
+#EXTINF:0 tvg-id="6124" tvg-logo="http://epg.one/img2/6124.png" tvg-rec="0",VF Рыбалка
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/16138/index.m3u8
+#EXTINF:0 tvg-id="765" tvg-logo="http://epg.one/img2/765.png" tvg-rec="7",Viju Nature
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/161/index.m3u8
+#EXTINF:0 tvg-id="765" tvg-logo="http://epg.one/img2/765.png" tvg-rec="0",Viju Nature HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15225/index.m3u8
+#EXTINF:0 tvg-id="765" tvg-logo="http://epg.one/img2/765.png" tvg-rec="3",Viju Nature orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9295/index.m3u8
+#EXTINF:0 tvg-id="8813" tvg-logo="http://epg.one/img2/8813.png" tvg-rec="0",Yosso TV Nature
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/31618/index.m3u8
+#EXTINF:0 tvg-id="367" tvg-logo="http://epg.one/img2/367.png" tvg-rec="7",Zоопарк
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BQETB7GS453AKA/731/index.m3u8
+#EXTINF:0 tvg-id="367" tvg-logo="http://epg.one/img2/367.png" tvg-rec="3",Zоопарк orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BQETB7GS453AKA/9276/index.m3u8
+#EXTINF:0 tvg-id="2498" tvg-logo="http://epg.one/img2/2498.png" tvg-rec="3",В мире животных HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2089/index.m3u8
-#EXTINF:-1 tvg-id="2498" tvg-logo="http://epg.one/img2/2498.png",В мире животных HD orig
+#EXTINF:0 tvg-id="2498" tvg-logo="http://epg.one/img2/2498.png" tvg-rec="3",В мире животных HD orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9048/index.m3u8
-#EXTINF:0 tvg-id="675" tvg-logo="http://epg.one/img2/675.png" tvg-rec="3",Моя Планета HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2090/index.m3u8
-#EXTINF:0 tvg-id="675" tvg-logo="http://epg.one/img2/675.png" tvg-rec="3",Моя Планета HD orig
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9050/index.m3u8
+#EXTINF:0 tvg-rec="3",Диалоги о рыбалке
+http://6f70ea18.ucomist.net/iptv/LXR64TCVBF7RZS3WAXVK7YQ3/2394/index.m3u8
+#EXTINF:0 tvg-id="2627" tvg-logo="http://epg.one/img2/2627.png" tvg-rec="3",Диалоги о рыбалке HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2394/index.m3u8
+#EXTINF:0 tvg-id="2483" tvg-logo="http://epg.one/img2/2483.png" tvg-rec="7",Дикая охота HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2004/index.m3u8
+#EXTINF:0 tvg-id="2483" tvg-logo="http://epg.one/img2/2483.png" tvg-rec="3",Дикая охота HD orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9081/index.m3u8
+#EXTINF:0 tvg-id="2484" tvg-logo="http://epg.one/img2/2484.png" tvg-rec="7",Дикая рыбалка HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2005/index.m3u8
+#EXTINF:0 tvg-id="2484" tvg-logo="http://epg.one/img2/2484.png" tvg-rec="3",Дикая рыбалка HD orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9082/index.m3u8
+#EXTINF:0 tvg-id="2283" tvg-logo="http://epg.one/img2/2283.png" tvg-rec="7",Дикий
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/847/index.m3u8
+#EXTINF:0 tvg-id="2283" tvg-logo="http://epg.one/img2/2283.png" tvg-rec="3",Дикий orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9282/index.m3u8
 #EXTINF:0 tvg-id="16" tvg-logo="http://epg.one/img2/16.png" tvg-rec="7",Доктор
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/512/index.m3u8
 #EXTINF:0 tvg-id="16" tvg-logo="http://epg.one/img2/16.png" tvg-rec="0",Доктор HD
@@ -72,3 +140,75 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9325/inde
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2074/index.m3u8
 #EXTINF:0 tvg-id="2495" tvg-logo="http://epg.one/img2/2495.png" tvg-rec="3",Живая природа HD orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9039/index.m3u8
+#EXTINF:0 tvg-id="113" tvg-logo="http://epg.one/img2/113.png" tvg-rec="0",ЖИВИ! HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/19252/index.m3u8
+#EXTINF:0 tvg-id="2298" tvg-logo="http://epg.one/img2/2298.png" tvg-rec="7",Загородная Жизнь
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/852/index.m3u8
+#EXTINF:0 tvg-id="2298" tvg-logo="http://epg.one/img2/2298.png" tvg-rec="0",Загородная Жизнь HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BQETB7GS453AKA/7348/index.m3u8
+#EXTINF:0 tvg-id="2298" tvg-logo="http://epg.one/img2/2298.png" tvg-rec="3",Загородная Жизнь orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9319/index.m3u8
+#EXTINF:0 tvg-id="2513" tvg-logo="http://epg.one/img2/2513.png" tvg-rec="3",Загородный int HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2124/index.m3u8
+#EXTINF:0 tvg-id="2513" tvg-logo="http://epg.one/img2/2513.png" tvg-rec="3",Загородный int HD orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9268/index.m3u8
+#EXTINF:0 tvg-id="2431" tvg-logo="http://epg.one/img2/2431.png" tvg-rec="3",Зоо ТВ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2100/index.m3u8
+#EXTINF:0 tvg-id="2431" tvg-logo="http://epg.one/img2/2431.png" tvg-rec="3",Зоо ТВ orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9324/index.m3u8
+#EXTINF:0 tvg-id="367" tvg-logo="http://epg.one/img2/367.png" tvg-rec="7",Зоопарк
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/731/index.m3u8
+#EXTINF:0 tvg-id="367" tvg-logo="http://epg.one/img2/367.png" tvg-rec="3",Зоопарк orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9276/index.m3u8
+#EXTINF:0 tvg-id="675" tvg-logo="http://epg.one/img2/675.png" tvg-rec="7",Моя Планета
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/117/index.m3u8
+#EXTINF:0 tvg-id="675" tvg-logo="http://epg.one/img2/675.png" tvg-rec="3",Моя Планета HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2090/index.m3u8
+#EXTINF:0 tvg-id="675" tvg-logo="http://epg.one/img2/675.png" tvg-rec="3",Моя Планета HD orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9050/index.m3u8
+#EXTINF:0 tvg-id="675" tvg-logo="http://epg.one/img2/675.png" tvg-rec="3",Моя Планета orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9300/index.m3u8
+#EXTINF:0 tvg-id="2028" tvg-logo="http://epg.one/img2/2028.png" tvg-rec="3",Моя Стихия
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9221/index.m3u8
+#EXTINF:0 tvg-id="2028" tvg-logo="http://epg.one/img2/2028.png" tvg-rec="0",Моя Стихия HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/7349/index.m3u8
+#EXTINF:0 tvg-id="2746" tvg-logo="http://epg.one/img2/2746.png" tvg-rec="3",Наша Сибирь 4K
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9330/index.m3u8
+#EXTINF:0 tvg-id="4444" tvg-logo="http://epg.one/img2/4444.png" tvg-rec="3",Наша Сибирь HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/4003/index.m3u8
+#EXTINF:0 tvg-id="4444" tvg-logo="http://epg.one/img2/4444.png" tvg-rec="0",Наша Сибирь HD orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15145/index.m3u8
+#EXTINF:0 tvg-id="9015" tvg-logo="http://epg.one/img2/9015.png" tvg-rec="0",Неизвестная Россия HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/16087/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ Неизвестная Россия HD
+http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/16087/index.m3u8
+#EXTINF:0 tvg-rec="7",Океан
+http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/703/index.m3u8
+#EXTINF:0 tvg-id="55" tvg-logo="http://epg.one/img2/55.png" tvg-rec="7",Океан HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/703/index.m3u8
+#EXTINF:0 tvg-id="2419" tvg-logo="http://epg.one/img2/2419.png" tvg-rec="7",Охота и рыбалка
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2019/index.m3u8
+#EXTINF:0 tvg-id="2419" tvg-logo="http://epg.one/img2/2419.png" tvg-rec="3",Охота и рыбалка orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9284/index.m3u8
+#EXTINF:0 tvg-id="1681" tvg-logo="http://epg.one/img2/1681.png" tvg-rec="7",Охотник и Рыболов HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/917/index.m3u8
+#EXTINF:0 tvg-id="1681" tvg-logo="http://epg.one/img2/1681.png" tvg-rec="3",Охотник и Рыболов HD orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9043/index.m3u8
+#EXTINF:0 tvg-id="2292" tvg-logo="http://epg.one/img2/2292.png" tvg-rec="7",Первый Вегетарианский
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/833/index.m3u8
+#EXTINF:0 tvg-id="2292" tvg-logo="http://epg.one/img2/2292.png" tvg-rec="3",Первый Вегетарианский orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9320/index.m3u8
+#EXTINF:0 tvg-id="2434" tvg-logo="http://epg.one/img2/2434.png" tvg-rec="3",Пёс и Ко
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2123/index.m3u8
+#EXTINF:0 tvg-rec="0",Рыболов HD
+http://6f70ea18.ucomist.net/iptv/LXR64TCVBF7RZS3WAXVK7YQ3/19254/index.m3u8
+#EXTINF:0 tvg-id="434" tvg-logo="http://epg.one/img2/434.png" tvg-rec="7",Усадьба
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/532/index.m3u8
+#EXTINF:0 tvg-id="434" tvg-logo="http://epg.one/img2/434.png" tvg-rec="3",Усадьба orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9279/index.m3u8
+#EXTINF:0 tvg-id="367" tvg-logo="http://epg.one/img2/367.png" tvg-rec="3",Зоопарк HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9097/index.m3u8
+#EXTINF:0 tvg-id="9093" tvg-logo="http://epg.one/img2/9093.png" tvg-rec="7",Лапки Live HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/2028/index.m3u8
+#EXTINF:0 tvg-id="434" tvg-logo="http://epg.one/img2/434.png" tvg-rec="0",Усадьба HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9071/index.m3u8
