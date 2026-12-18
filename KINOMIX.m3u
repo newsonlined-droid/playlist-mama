@@ -1,4 +1,817 @@
 #EXTM3U url-tvg="http://epg.one/epg.xml.gz"
+#EXTINF:0 group-title="ТНТ",AlisaTv Tnt
+#EXTGRP:ТНТ
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3148/stream.m3u8
+#EXTINF:0 group-title="ТНТ",AlisaTv СашаТаня
+#EXTGRP:ТНТ
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3098/stream.m3u8
+#EXTINF:0 group-title="ТНТ",DITV Жуки
+#EXTGRP:ТНТ
+http://cdn.iptvcinema.ru/ditv_serialzhuki/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:0 tvg-id="Xno_epg_cinema" tvg-logo="https://iptv.pm/images/epg/7745.jpg?v1791056175" group-title="ТНТ",DITV Сериал Жуки
+#EXTGRP:ТНТ
+http://bel.seeetv.cc/play/51800/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://iptv.pm/images/epg/5679.jpg?v1791047094" group-title="ТНТ",DITV Счастливы вместе
+#EXTGRP:ТНТ
+http://bel.seeetv.cc/play/2070/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 tvg-id="X99925" tvg-logo="https://iptv.pm/images/epg/7348.png?v1795163202" group-title="ТНТ",KLI Битва Экстрасенсов
+#EXTGRP:ТНТ
+http://bel.seeetv.cc/play/7348/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 group-title="ТНТ",Oasis СашаТаня
+#EXTGRP:ТНТ
+http://cdn.iptvcinema.ru/lb0/oasis_sasha_tanya_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:0 tvg-id="2260" tvg-logo="http://epg.cdntv.online/img/2260.png" group-title="ТНТ",Play-x Игра (тнт) HD
+#EXTGRP:ТНТ
+http://cdntv.online/high/kf28bzwndi/2260.m3u8
+#EXTINF:0 tvg-id="4694" tvg-logo="http://epg.one/img2/4694.png" tvg-rec="7" group-title="ТНТ",StrahTV Интерны ТВ
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/11060/index.m3u8
+#EXTINF:0 tvg-id="8799" tvg-logo="http://epg.one/img2/8799.png" tvg-rec="0" group-title="ТНТ",StrahTV Ольга HD
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/31718/index.m3u8
+#EXTINF:0 tvg-id="4697" tvg-logo="http://epg.one/img2/4697.png" tvg-rec="7" group-title="ТНТ",StrahTV Универ ТВ
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/11063/index.m3u8
+#EXTINF:0 group-title="ТНТ",Susuz Универ
+#EXTGRP:ТНТ
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3244/stream.m3u8
+#EXTINF:0 tvg-id="TNT.ru@SD" tvg-logo="https://i.imgur.com/T4A6rEI.png" group-title="ТНТ",TNT (Russia) (576p)
+#EXTGRP:ТНТ
+http://stream.mcquack.net/135/index.m3u8
+#EXTINF:0 tvg-id="TNT.ru@HD" tvg-logo="https://i.imgur.com/T4A6rEI.png" group-title="ТНТ",TNT (Russia) HD (1080p)
+#EXTGRP:ТНТ
+http://45.153.24.78/TNT/index.m3u8
+#EXTINF:0 tvg-id="2343" tvg-logo="http://epg.one/img2/2343.png" tvg-rec="3" group-title="ТНТ",TNT HD US
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BYLVWVF26T7ZPE/1102/index.m3u8
+#EXTINF:0 tvg-logo="https://cassy.tv/epglogo/streams/nologo.png" group-title="ТНТ",TNT Novelas
+#EXTGRP:ТНТ
+http://bel.seeetv.cc/play/51599/B190F37A22762A4/video.m3u8
+#EXTINF:0 group-title="ТНТ",TNT Series HD
+#EXTGRP:ТНТ
+http://116.121.59.72:9981/stream/channel/03d0f07cdf30016ba393a0e9f5529327
+#EXTINF:0 tvg-id="Xbt-sport1" tvg-logo="https://cassy.tv/epglogo/streams/5319.png" group-title="ТНТ",TNT Sport 1 FHD 50fps
+#EXTGRP:ТНТ
+http://bel.seeetv.cc/play/52076/B190F37A22762A4/video.m3u8
+#EXTINF:0 tvg-id="Xbt-sport2" tvg-logo="https://cassy.tv/epglogo/streams/5320.png" group-title="ТНТ",TNT Sport 2 FHD 50fps
+#EXTGRP:ТНТ
+http://bel.seeetv.cc/play/52075/B190F37A22762A4/video.m3u8
+#EXTINF:0 tvg-id="Xbt-sport3" tvg-logo="https://cassy.tv/epglogo/streams/5321.png" group-title="ТНТ",TNT Sport 3 FHD 50fps
+#EXTGRP:ТНТ
+http://bel.seeetv.cc/play/52074/B190F37A22762A4/video.m3u8
+#EXTINF:0 tvg-id="Xbt-sport4" tvg-logo="https://cassy.tv/epglogo/streams/5322.png" group-title="ТНТ",TNT Sport 4 FHD 50fps
+#EXTGRP:ТНТ
+http://bel.seeetv.cc/play/51529/B190F37A22762A4/video.m3u8
+#EXTINF:0 tvg-id="2889" tvg-logo="http://epg.one/img2/2889.png" tvg-rec="3" group-title="ТНТ",TNT Sports 1 FHD UK
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BYLVWVF26T7ZPE/2505/index.m3u8
+#EXTINF:0 tvg-id="2890" tvg-logo="http://epg.one/img2/2890.png" tvg-rec="3" group-title="ТНТ",TNT Sports 2 HD UK
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BYLVWVF26T7ZPE/2506/index.m3u8
+#EXTINF:0 tvg-id="3560" tvg-logo="http://epg.one/img2/3560.png" tvg-rec="3" group-title="ТНТ",TNT Sports 3 HD UK
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/6564/index.m3u8
+#EXTINF:0 tvg-id="6507" tvg-logo="http://epg.one/img2/6507.png" tvg-rec="0" group-title="ТНТ",TNT Sports 4 HD UK
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/Q8NQ4K4NST5Q3E3SXR6E8D9F/19054/index.m3u8
+#EXTINF:0 tvg-id="TNT4.ru@SD" tvg-logo="https://i.imgur.com/gBokU5i.png" group-title="ТНТ",TNT4 (576p)
+#EXTGRP:ТНТ
+http://flussonic.linkintel.ru/tnt4/index.m3u8
+#EXTINF:0 tvg-id="Xvelilla-sw" tvg-logo="https://iptv.pm/images/epg/6809.png?v1793980757" group-title="ТНТ",Velilla TV Счастливы вместе
+#EXTGRP:ТНТ
+http://bel.seeetv.cc/play/51338/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 tvg-id="6153" tvg-logo="http://epg.one/img2/6153.png" tvg-rec="0" group-title="ТНТ",VF Наша Раша
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/17010/index.m3u8
+#EXTINF:0 tvg-id="6706" tvg-logo="http://epg.one/img2/6706.png" tvg-rec="0" group-title="ТНТ",VF Однажды в России
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/19286/index.m3u8
+#EXTINF:0 tvg-id="6158" tvg-logo="http://epg.one/img2/6158.png" tvg-rec="0" group-title="ТНТ",VF Реальные пацаны
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/17015/index.m3u8
+#EXTINF:0 tvg-id="6151" tvg-logo="http://epg.one/img2/6151.png" tvg-rec="0" group-title="ТНТ",VF СашаТаня
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/17008/index.m3u8
+#EXTINF:0 tvg-id="7271" tvg-logo="http://epg.one/img2/7271.png" tvg-rec="3" group-title="ТНТ",VF Счастливы Вместе
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9242/index.m3u8
+#EXTINF:0 tvg-id="5197" tvg-logo="http://epg.one/img2/5197.png" tvg-rec="0" group-title="ТНТ",VF Универ
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/13084/index.m3u8
+#EXTINF:0 tvg-id="6156" tvg-logo="http://epg.one/img2/6156.png" tvg-rec="0" group-title="ТНТ",VF Универ новая общага
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/17013/index.m3u8
+#EXTINF:0 tvg-id="2836" tvg-logo="http://epg.one/img2/2836.png" tvg-rec="3" group-title="ТНТ",Камеди HD orig
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9091/index.m3u8
+#EXTINF:0 tvg-id="kamedi" group-title="ТНТ",Камедиᴴᴰ
+#EXTGRP:ТНТ
+http://188.134.7.215:4022/udp/235.10.10.160:1234
+#EXTINF:0 group-title="ТНТ",Колобок Универ
+#EXTGRP:ТНТ
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3477/stream.m3u8
+#EXTINF:0 tvg-id="tnt-pl4" tvg-logo="https://oktv.uz/Channels/ch_27.png" group-title="ТНТ",ТНТ ( +4) FD
+#EXTGRP:ТНТ
+https://streaming.televizor-24-tochka.ru/live/38.m3u8
+#EXTINF:0 tvg-id="353" tvg-logo="http://epg.one/img2/353.png" tvg-rec="0" group-title="ТНТ",ТНТ +0 (Белгород)
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15428/index.m3u8
+#EXTINF:0 tvg-id="353" tvg-logo="http://epg.one/img2/353.png" tvg-rec="0" group-title="ТНТ",ТНТ +0 (Липецк)
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15374/index.m3u8
+#EXTINF:0 tvg-id="353" tvg-logo="http://epg.one/img2/353.png" tvg-rec="0" group-title="ТНТ",ТНТ +0 (Невинномысск)
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15332/index.m3u8
+#EXTINF:0 tvg-id="353" tvg-logo="http://epg.one/img2/353.png" tvg-rec="0" group-title="ТНТ",ТНТ +0 (Тамбов)
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15473/index.m3u8
+#EXTINF:0 tvg-id="353" tvg-logo="http://epg.one/img2/353.png" tvg-rec="0" group-title="ТНТ",ТНТ +0 (Элиста)
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15460/index.m3u8
+#EXTINF:0 tvg-id="tnt-pl2" tvg-logo="http://cdn.server-iptv.live/logo/tv/tnt-pl2.png" group-title="ТНТ",ТНТ +2
+#EXTGRP:ТНТ
+http://ott.server-iptv.live/186/video.m3u8?token=S7A52C0737
+#EXTINF:0 tvg-id="3022" tvg-logo="http://epg.one/img2/3022.png" tvg-rec="0" group-title="ТНТ",ТНТ +2 (Белорецк)
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15462/index.m3u8
+#EXTINF:0 tvg-id="3022" tvg-logo="http://epg.one/img2/3022.png" tvg-rec="0" group-title="ТНТ",ТНТ +2 (Нефтекамск)
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15485/index.m3u8
+#EXTINF:0 tvg-id="3022" tvg-logo="http://epg.one/img2/3022.png" tvg-rec="0" group-title="ТНТ",ТНТ +2 (Уфа)
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15304/index.m3u8
+#EXTINF:0 tvg-id="3023" tvg-logo="http://epg.one/img2/3023.png" tvg-rec="0" group-title="ТНТ",ТНТ +3 (Омск)
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15383/index.m3u8
+#EXTINF:0 tvg-id="tnt-pl4" tvg-logo="http://cdn.server-iptv.live/logo/tv/tnt-pl4.png" group-title="ТНТ",ТНТ +4
+#EXTGRP:ТНТ
+http://ott.server-iptv.live/174/video.m3u8?token=S7A52C0737
+#EXTINF:0 tvg-id="3023" tvg-logo="http://epg.one/img2/3023.png" tvg-rec="0" group-title="ТНТ",ТНТ +4 (Алтай)
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15298/index.m3u8
+#EXTINF:0 tvg-id="3023" tvg-logo="http://epg.one/img2/3023.png" tvg-rec="0" group-title="ТНТ",ТНТ +4 (Томск)
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15398/index.m3u8
+#EXTINF:0 tvg-id="353" tvg-logo="http://epg.one/img2/353.png" tvg-rec="0" group-title="ТНТ",ТНТ +5 (Иркутск)
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BQETB7GS453AKA/15357/index.m3u8
+#EXTINF:0 tvg-id="chnl-397" tvg-logo="http://ru1.plist.link/plepg/img/channels/397.png?6a6fb7eaed493" tvg-rec="3" group-title="ТНТ",ТНТ +6
+#EXTGRP:ТНТ
+http://ru1.plist.link:3355/FGfpnUmovVu7397/index.m3u8?token=Y3LKAz0gQjpoCfYX_owCpWt7-h5lNmnOKxelJNbPsizCf5nNcSEcEu25w4-CNI6x.tg6457680141
+#EXTINF:0 tvg-id="tnt-pl7" tvg-logo="http://cdn.server-iptv.live/logo/tv/tnt-pl7.png" group-title="ТНТ",ТНТ +7
+#EXTGRP:ТНТ
+http://ott.server-iptv.live/197/video.m3u8?token=S7A52C0737
+#EXTINF:0 tvg-id="3024" tvg-logo="http://epg.one/img2/3024.png" tvg-rec="0" group-title="ТНТ",ТНТ +7 (Владивосток)
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15350/index.m3u8
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -10ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-36000
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -11ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-39600
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -12ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-43200
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -13ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-46800
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -14ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-50400
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -15ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-57600
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -16ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-61200
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -1ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-3600
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -2ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-7200
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -3ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-10800
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -4ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-14400
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -5ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-18000
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -6ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-21600
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -7ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-25200
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -8ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-28800
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -9ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-32400
+#EXTINF:0 tvg-id="tnt-int-eu" tvg-logo="https://iptvx.one/picons/tnt-int-eu.png" group-title="ТНТ",ТНТ International (Европа)
+#EXTGRP:ТНТ
+http://91.228.35.249:8001/1:0:1:6a7:3138:13e:820000:0:0:0:
+#EXTINF:0 tvg-id="5692" tvg-logo="http://epg.one/img2/5692.png" tvg-rec="0" group-title="ТНТ",ТНТ International HD
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15230/index.m3u8
+#EXTINF:0 tvg-id="chnl-716" tvg-logo="http://ru1.plist.link/plepg/img/channels/716.png?6a6fb7eaed62f" tvg-rec="0" group-title="ТНТ",ТНТ Music HD
+#EXTGRP:ТНТ
+http://ru1.plist.link:3355/FGfpnUmovVu6716/index.m3u8?token=Z2WiYdNOX1raxSby5DNtkCnO7_3xyeB_0RogmBtamOgAuT7vkobZTwcch5V0VQ5r.tg6457680141
+#EXTINF:0 tvg-logo="https://i.imgur.com/sz9gTTr.png" group-title="ТНТ",ТНТ Music Radio
+#EXTGRP:ТНТ
+https://tntradio.hostingradio.ru:8027/tntradio128.mp3
+#EXTINF:0 tvg-id="353" tvg-logo="http://epg.one/img2/353.png" tvg-rec="0" group-title="ТНТ",ТНТ UHD
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/19238/index.m3u8
+#EXTINF:0 tvg-id="tnt4-pl2" tvg-logo="http://cdn.server-iptv.live/logo/tv/tnt4-pl2.png" group-title="ТНТ",ТНТ4 (+2)
+#EXTGRP:ТНТ
+http://ott.server-iptv.live/158/video.m3u8?token=S7A52C0737
+#EXTINF:0 tvg-id="tnt4-pl4" tvg-logo="http://cdn.server-iptv.live/logo/tv/tnt4-pl4.png" group-title="ТНТ",ТНТ4 (+4)
+#EXTGRP:ТНТ
+http://ott.server-iptv.live/157/video.m3u8?token=S7A52C0737
+#EXTINF:0 tvg-id="tnt4-pl7" tvg-logo="http://cdn.server-iptv.live/logo/tv/tnt4-pl7.png" group-title="ТНТ",ТНТ4 (+7)
+#EXTGRP:ТНТ
+http://ott.server-iptv.live/154/video.m3u8?token=S7A52C0737
+#EXTINF:0 tvg-id="1649" tvg-logo="http://epg.one/img2/1649.png" tvg-rec="0" group-title="ТНТ",ТНТ4 +0 (Тамбов)
+#EXTGRP:ТНТ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15401/index.m3u8
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -10ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-36000
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -11ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-39600
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -12ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-43200
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -13ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-46800
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -14ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-50400
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -15ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-57600
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -16ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-61200
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -1ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-3600
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -2ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-7200
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -3ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-10800
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -4ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-14400
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -5ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-18000
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -6ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-21600
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -7ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-25200
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -8ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-28800
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -9ч
+#EXTGRP:ТНТ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-32400
+#EXTINF:0 tvg-id="tnt4" tvg-logo="http://cdn.server-iptv.live/logo/tv/tnt4-ru.png" group-title="ТНТ",ТНТ4 HD
+#EXTGRP:ТНТ
+http://ott.server-iptv.live/0121/video.m3u8?token=S7A52C0737
+#EXTINF:0 group-title="ТНТ",ЧебурТВ Интерны
+#EXTGRP:ТНТ
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3353/stream.m3u8
+#EXTINF:0 group-title="ТНТ",ЧебурТв Ольга
+#EXTGRP:ТНТ
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3379/stream.m3u8
+#EXTINF:0 group-title="ТНТ",ЧебурТВ Реальные пацаны
+#EXTGRP:ТНТ
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3563/stream.m3u8
+#EXTINF:0 group-title="ТНТ",ЧебурТВ СашаТаня
+#EXTGRP:ТНТ
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3470/stream.m3u8
+#EXTINF:0 group-title="ТНТ",ЧебурТВ Сериалы ТНТ
+#EXTGRP:ТНТ
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3528/stream.m3u8
+#EXTINF:0 tvg-logo="https://static.kinoafisha.info/k/series_shots/1920x1080/upload/series/frames/4/7/3/9374/4ce700dcc6e35082e618007cc78ecbe4.jpg" group-title="НТВ",AlisaTv Следствие Вели
+#EXTGRP:НТВ
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3196/stream.m3u8
+#EXTINF:0 tvg-id="cineman-gluhar" tvg-logo="http://cdn.server-iptv.live/logo/tv/cineman-gluhar.png" group-title="НТВ",CineMan Глухарь + Карпов
+#EXTGRP:НТВ
+http://ott.server-iptv.live/1672/video.m3u8?token=S7A52C0737
+#EXTINF:0 tvg-id="cineman-lesnik" tvg-logo="http://cdn.server-iptv.live/logo/tv/Cineman-Forester.png" group-title="НТВ",CineMan Лесник
+#EXTGRP:НТВ
+http://ott.server-iptv.live/1659/video.m3u8?token=S7A52C0737
+#EXTINF:0 tvg-id="cineman-musw" tvg-logo="http://cdn.server-iptv.live/logo/tv/Cineman-MW.png" group-title="НТВ",CineMan Ментовские Войны
+#EXTGRP:НТВ
+http://ott.server-iptv.live/1657/video.m3u8?token=S7A52C0737
+#EXTINF:0 tvg-id="cineman-pes" tvg-logo="http://cdn.server-iptv.live/logo/tv/CineMan-Pes.png" group-title="НТВ",CineMan ПёС
+#EXTGRP:НТВ
+http://ott.server-iptv.live/1658/video.m3u8?token=S7A52C0737
+#EXTINF:0 tvg-id="6052" tvg-logo="http://epg.one/img2/6052.png" tvg-rec="0" group-title="НТВ",CineMan ПёС + Лихач
+#EXTGRP:НТВ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/16064/index.m3u8
+#EXTINF:0 group-title="НТВ",Cub ok Глухарь и другие
+#EXTGRP:НТВ
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3039/stream.m3u8
+#EXTINF:0 group-title="НТВ",Cub ok Ментовские войны
+#EXTGRP:НТВ
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3045/stream.m3u8
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://iptv.pm/images/epg/5679.jpg?v1791047094" group-title="НТВ",DITV Глухарь
+#EXTGRP:НТВ
+http://bel.seeetv.cc/play/2060/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://iptv.pm/images/epg/5681.jpg?v1791047079" group-title="НТВ",DITV Карпов
+#EXTGRP:НТВ
+http://bel.seeetv.cc/play/2056/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 tvg-id="Xno_epg_cinema" tvg-logo="https://iptv.pm/images/epg/7731.jpg?v1791055909" group-title="НТВ",DITV Невский
+#EXTGRP:НТВ
+http://bel.seeetv.cc/play/51793/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 tvg-id="Xno_epg_cinema" tvg-logo="https://iptv.pm/images/epg/7709.jpg?v1791055360" group-title="НТВ",DITV НТВ Сериалы
+#EXTGRP:НТВ
+http://bel.seeetv.cc/play/51782/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://iptv.pm/images/epg/5679.jpg?v1791047094" group-title="НТВ",DITV Пёс
+#EXTGRP:НТВ
+http://bel.seeetv.cc/play/2064/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 group-title="НТВ",Dıtv НТВ СЕРИАЛЫ
+#EXTGRP:НТВ
+http://cdn.iptvcinema.ru/ditv_ntvseriali/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:0 group-title="НТВ",ETV Морские дьяволы
+#EXTGRP:НТВ
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3411/stream.m3u8
+#EXTINF:0 tvg-id="Xgoldline-nevski" tvg-logo="https://iptv.pm/images/epg/1817.png?v1744358816" tvg-rec="5" group-title="НТВ",GL Невский
+#EXTGRP:НТВ
+http://bel.seeetv.cc/play/1817/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 group-title="НТВ",Lag Невский
+#EXTGRP:НТВ
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3129/stream.m3u8
+#EXTINF:0 tvg-id="NTV.ru@SD" tvg-logo="https://i.imgur.com/9r1BKzK.png" group-title="НТВ",NTV (Russia) (576p)
+#EXTGRP:НТВ
+http://45.153.24.78/NTV/index.m3u8
+#EXTINF:0 tvg-id="NTV.ru@Plus1" tvg-logo="https://i.imgur.com/9r1BKzK.png" group-title="НТВ",NTV (Russia) +1 (576p)
+#EXTGRP:НТВ
+https://cdn.ntv.ru/ntv1/playlist.m3u8
+#EXTINF:0 tvg-id="NTV.ru@Plus2" tvg-logo="https://i.imgur.com/9r1BKzK.png" group-title="НТВ",NTV (Russia) +2 (576p)
+#EXTGRP:НТВ
+https://cdn.ntv.ru/ntv2/playlist.m3u8
+#EXTINF:0 tvg-id="NTV.ru@Plus4" tvg-logo="https://i.imgur.com/9r1BKzK.png" group-title="НТВ",NTV (Russia) +4 (576p)
+#EXTGRP:НТВ
+https://cdn.ntv.ru/ntv4/playlist.m3u8
+#EXTINF:0 tvg-id="NTV.ru@Plus7" tvg-logo="https://i.imgur.com/9r1BKzK.png" group-title="НТВ",NTV (Russia) +7 (576p)
+#EXTGRP:НТВ
+https://cdn.ntv.ru/ntv7/playlist.m3u8
+#EXTINF:0 tvg-id="NTV.ru@HD" tvg-logo="https://i.imgur.com/9r1BKzK.png" group-title="НТВ",NTV (Russia) HD (1080p)
+#EXTGRP:НТВ
+https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https
+#EXTINF:0 tvg-id="2601" tvg-logo="http://epg.one/img2/2601.png" tvg-rec="3" group-title="НТВ",NTV FHD TR
+#EXTGRP:НТВ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BYLVWVF26T7ZPE/6924/index.m3u8
+#EXTINF:0 tvg-id="NTVLaw.ru@SD" tvg-logo="https://i.imgur.com/3ChnWGg.png" group-title="НТВ",NTV Law (576p)
+#EXTGRP:НТВ
+https://cdn.ntv.ru/th_pravo/playlist.m3u8
+#EXTINF:0 tvg-logo="https://cassy.tv/epglogo/streams/nologo.png" group-title="НТВ",NTV Live Stream
+#EXTGRP:НТВ
+http://bel.seeetv.cc/play/994/B190F37A22762A4/video.m3u8
+#EXTINF:0 group-title="НТВ",NTV MIR
+#EXTGRP:НТВ
+http://188.93.95.83/ntvmir/index.m3u8
+#EXTINF:0 tvg-id="NTVSeries.ru@SD" tvg-logo="https://i.imgur.com/QdVa8tl.png" group-title="НТВ",NTV Series (576p)
+#EXTGRP:НТВ
+http://stream.mcquack.net/301/index.m3u8
+#EXTINF:0 tvg-id="NTVSledstviyeveli.ru@SD" tvg-logo="https://image.tmdb.org/t/p/original/qGCnptpQ9slUAoZ7e5y1Dk4TtjJ.png" group-title="НТВ",NTV Sledstviye veli (1080p) [Geo-blocked]
+#EXTGRP:НТВ
+https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledstvie_veli_hd/324/1/index.m3u8
+#EXTINF:0 tvg-id="NTVStyle.ru@SD" tvg-logo="https://i.imgur.com/rX6K6qT.png" group-title="НТВ",NTV Style (576p)
+#EXTGRP:НТВ
+https://cdn.ntv.ru/th_style/playlist.m3u8
+#EXTINF:0 tvg-id="NTVSvoyaigra.ru@SD" tvg-logo="https://dictant.rgo.ru/sites/default/files/styles/fullscreen/public/logo3.png" group-title="НТВ",NTV Svoya igra (1080p)
+#EXTGRP:НТВ
+https://cdn-dvr.ntv.ru/th_svoya_igra/index.m3u8
+#EXTINF:0 tvg-id="NTVVitrina.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/NTV_logo_2003.svg/1280px-NTV_logo_2003.svg.png" group-title="НТВ",NTV Vitrina (720p)
+#EXTGRP:НТВ
+https://cdn.ntv.ru/vitrina/index.m3u8
+#EXTINF:0 tvg-id="NTVHit.ru@SD" tvg-logo="https://i.imgur.com/FfKBvz5.png" group-title="НТВ",NTV-Hit (576p)
+#EXTGRP:НТВ
+http://178.134.1.158:8081/ntvhit/index.m3u8
+#EXTINF:0 tvg-id="tvplay-sledstvieveli" tvg-logo="https://avatars.mds.yandex.net/i?id=be7de0f7249e07008358b257afbf8a97_l-6598906-images-thumbs&n=13" group-title="НТВ",TvPlay Следствие Вели
+#EXTGRP:НТВ
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3195/stream.m3u8
+#EXTINF:0 tvg-id="Xvelilla-balabol" tvg-logo="https://iptv.pm/images/epg/51379.png?v1793978748" group-title="НТВ",Velilla TV Балабол HD
+#EXTGRP:НТВ
+http://bel.seeetv.cc/play/51379/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 tvg-id="Xvelilla-mordiav2" tvg-logo="https://iptv.pm/images/epg/6789.png?v1793979066" group-title="НТВ",Velilla TV Морские дьяволы 2 HD
+#EXTGRP:НТВ
+http://bel.seeetv.cc/play/51328/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 tvg-id="Xvelilla-mordiav" tvg-logo="https://iptv.pm/images/epg/6787.png?v1793978983" group-title="НТВ",Velilla TV Морские дьяволы HD
+#EXTGRP:НТВ
+http://bel.seeetv.cc/play/51327/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 tvg-id="5195" tvg-logo="http://epg.one/img2/5195.png" tvg-rec="0" group-title="НТВ",VF Тайны следствия
+#EXTGRP:НТВ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/13082/index.m3u8
+#EXTINF:0 group-title="НТВ",ДЕТСКИЕ ПЕСЕНКИ
+#EXTGRP:НТВ
+https://live-mirror-18.ott.tricolor.tv/dtv/id1008_MSKSG-PVR-1--kinozal_22_sd/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI1MjA0MDkwNTk0OTM0NSIsImV4cCI6MTc5NzMzNjE3MSwiaHdpZCI6ImYxY2I2OGZiZDVjMzI5NTA3ZGQ1ZjE2M2MzMjlkMjYyMDNhYmViZTc0M2YyOTc4ZmYwZDM2ZmRlMmJhMjE0ZGEiLCJsYXN0X3JlcV9kYXRlIjoxNzk2NzMxMzcxLCJzZXNzaW9uX2lkIjoiYzhlYmJhM2VkNDcxZmM0ZTkyNzhkYzBjMWJiYzkwNmYiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.eMHZKZepmodo3M2B2mJUk0Vm5j5Ho9w2sMgPMXkj6pw
+#EXTINF:0 tvg-id="Xzal-02-tricolor" tvg-logo="https://iptv.pm/images/epg/2007.png?v1794132995" group-title="НТВ",Зал 2 (След)
+#EXTGRP:НТВ
+http://bel.seeetv.cc/play/2007/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 tvg-id="Xzal-27-tricolor" tvg-logo="https://iptv.pm/images/epg/8195.png?v1795606777" group-title="НТВ",Зал 27 (Улицы разбитых фонарей)
+#EXTGRP:НТВ
+http://bel.seeetv.cc/play/52024/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 tvg-id="Xzal-03-tricolor" tvg-logo="https://iptv.pm/images/epg/2028.png?v1794133020" group-title="НТВ",Зал 3 (Ментовские войны)
+#EXTGRP:НТВ
+http://bel.seeetv.cc/play/2028/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 group-title="НТВ",КАРПОВ
+#EXTGRP:НТВ
+https://live-mirror-18.ott.tricolor.tv/dtv/id1014_MSKSG-PVR-1--Kinozal26_SD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI1MjA0MDkwNTk0OTM0NSIsImV4cCI6MTc5NzMzNjE3MSwiaHdpZCI6ImYxY2I2OGZiZDVjMzI5NTA3ZGQ1ZjE2M2MzMjlkMjYyMDNhYmViZTc0M2YyOTc4ZmYwZDM2ZmRlMmJhMjE0ZGEiLCJsYXN0X3JlcV9kYXRlIjoxNzk2NzMxMzcxLCJzZXNzaW9uX2lkIjoiYzhlYmJhM2VkNDcxZmM0ZTkyNzhkYzBjMWJiYzkwNmYiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.eMHZKZepmodo3M2B2mJUk0Vm5j5Ho9w2sMgPMXkj6pw
+#EXTINF:0 tvg-logo="https://pic.rutubelist.ru/video/0b/38/0b3870e9da51c84bef1e2fc52c3b49dc.jpg" group-title="НТВ",Колобок Следствие Вели
+#EXTGRP:НТВ
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3358/stream.m3u8
+#EXTINF:0 tvg-id="ntv-pl2" tvg-logo="http://cdn.server-iptv.live/logo/tv/ntv-pl2.png" group-title="НТВ",НТВ (+2)
+#EXTGRP:НТВ
+http://ott.server-iptv.live/184/video.m3u8?token=S7A52C0737
+#EXTINF:0 tvg-id="ntv-pl4" tvg-logo="http://cdn.server-iptv.live/logo/tv/ntv-pl4.png" group-title="НТВ",НТВ (+4)
+#EXTGRP:НТВ
+http://ott.server-iptv.live/185/video.m3u8?token=S7A52C0737
+#EXTINF:0 tvg-id="ntv-pl7" tvg-logo="http://cdn.server-iptv.live/logo/tv/ntv-pl7.png" group-title="НТВ",НТВ (+7)
+#EXTGRP:НТВ
+http://ott.server-iptv.live/161/video.m3u8?token=S7A52C0737
+#EXTINF:0 tvg-id="ntv-mn1" tvg-logo="http://cdn.server-iptv.live/logo/tv/ntv-mn1.png" group-title="НТВ",НТВ (-1)
+#EXTGRP:НТВ
+http://ott.server-iptv.live/139/video.m3u8?token=S7A52C0737
+#EXTINF:0 tvg-id="596" tvg-logo="http://epg.cdntv.online/img/596.png" group-title="НТВ",НТВ (Мурманск)
+#EXTGRP:НТВ
+http://cdntv.online/high/kf28bzwndi/596.m3u8
+#EXTINF:0 tvg-id="162" tvg-logo="http://epg.one/img2/162.png" tvg-rec="0" group-title="НТВ",НТВ +0 (Белгород)
+#EXTGRP:НТВ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BQETB7GS453AKA/15410/index.m3u8
+#EXTINF:0 tvg-id="162" tvg-logo="http://epg.one/img2/162.png" tvg-rec="0" group-title="НТВ",НТВ +0 (Липецк)
+#EXTGRP:НТВ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15315/index.m3u8
+#EXTINF:0 tvg-id="162" tvg-logo="http://epg.one/img2/162.png" tvg-rec="0" group-title="НТВ",НТВ +0 (Невинномысск)
+#EXTGRP:НТВ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15322/index.m3u8
+#EXTINF:0 tvg-id="162" tvg-logo="http://epg.one/img2/162.png" tvg-rec="0" group-title="НТВ",НТВ +0 (Тамбов)
+#EXTGRP:НТВ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15466/index.m3u8
+#EXTINF:0 tvg-id="162" tvg-logo="http://epg.one/img2/162.png" tvg-rec="0" group-title="НТВ",НТВ +0 (Элиста)
+#EXTGRP:НТВ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15449/index.m3u8
+#EXTINF:0 tvg-id="chnl-445" tvg-logo="http://ru1.plist.link/plepg/img/channels/445.png?6a6fb7eaed493" tvg-rec="0" group-title="НТВ",НТВ +1
+#EXTGRP:НТВ
+http://ru1.plist.link:3355/FGfpnUmovVu8445/index.m3u8?token=Y3LKAz0gQjpoCfYX_owCpTlwKDroqztEK_65oOOqDhbiXJT9Xq2vAomRgnx6JTBX.tg6457680141
+#EXTINF:0 tvg-id="2036" tvg-logo="http://epg.one/img2/2036.png" tvg-rec="0" group-title="НТВ",НТВ +2 (Нефтекамск)
+#EXTGRP:НТВ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15384/index.m3u8
+#EXTINF:0 tvg-id="2036" tvg-logo="http://epg.one/img2/2036.png" tvg-rec="0" group-title="НТВ",НТВ +2 (Уфа)
+#EXTGRP:НТВ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15305/index.m3u8
+#EXTINF:0 tvg-id="2964" tvg-logo="http://epg.one/img2/2964.png" tvg-rec="0" group-title="НТВ",НТВ +3 (Омск)
+#EXTGRP:НТВ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15433/index.m3u8
+#EXTINF:0 tvg-id="162" tvg-logo="http://epg.one/img2/162.png" tvg-rec="0" group-title="НТВ",НТВ +4 (Алтай)
+#EXTGRP:НТВ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15290/index.m3u8
+#EXTINF:0 tvg-id="2964" tvg-logo="http://epg.one/img2/2964.png" tvg-rec="0" group-title="НТВ",НТВ +4 (Томск)
+#EXTGRP:НТВ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15388/index.m3u8
+#EXTINF:0 tvg-id="chnl-390" tvg-logo="http://ru1.plist.link/plepg/img/channels/390.png?6a6fb7eaed493" tvg-rec="3" group-title="НТВ",НТВ +6
+#EXTGRP:НТВ
+http://ru1.plist.link:3355/FGfpnUmovVu2390/index.m3u8?token=Y3LKAz0gQjpoCfYX_owCpa4Tv6Ui-uyTG9SmIykTifSWa8ipxxie6GWLjeFCqCtH.tg6457680141
+#EXTINF:0 tvg-id="3028" tvg-logo="http://epg.one/img2/3028.png" tvg-rec="0" group-title="НТВ",НТВ +7 (Владивосток)
+#EXTGRP:НТВ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15336/index.m3u8
+#EXTINF:0 tvg-id="3029" tvg-logo="http://epg.one/img2/3029.png" tvg-rec="0" group-title="НТВ",НТВ +8
+#EXTGRP:НТВ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/6053/index.m3u8
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/ntv-white.png" group-title="НТВ",НТВ -10ч
+#EXTGRP:НТВ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8?version=2&offset=-36000
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/ntv-white.png" group-title="НТВ",НТВ -11ч
+#EXTGRP:НТВ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8?version=2&offset=-39600
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/ntv-white.png" group-title="НТВ",НТВ -12ч
+#EXTGRP:НТВ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8?version=2&offset=-43200
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/ntv-white.png" group-title="НТВ",НТВ -13ч
+#EXTGRP:НТВ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8?version=2&offset=-46800
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/ntv-white.png" group-title="НТВ",НТВ -14ч
+#EXTGRP:НТВ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8?version=2&offset=-50400
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/ntv-white.png" group-title="НТВ",НТВ -15ч
+#EXTGRP:НТВ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8?version=2&offset=-57600
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/ntv-white.png" group-title="НТВ",НТВ -16ч
+#EXTGRP:НТВ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8?version=2&offset=-61200
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/ntv-white.png" group-title="НТВ",НТВ -1ч
+#EXTGRP:НТВ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8?version=2&offset=-3600
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/ntv-white.png" group-title="НТВ",НТВ -2ч
+#EXTGRP:НТВ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8?version=2&offset=-7200
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/ntv-white.png" group-title="НТВ",НТВ -3ч
+#EXTGRP:НТВ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8?version=2&offset=-10800
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/ntv-white.png" group-title="НТВ",НТВ -4ч
+#EXTGRP:НТВ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8?version=2&offset=-14400
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/ntv-white.png" group-title="НТВ",НТВ -5ч
+#EXTGRP:НТВ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8?version=2&offset=-18000
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/ntv-white.png" group-title="НТВ",НТВ -6ч
+#EXTGRP:НТВ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8?version=2&offset=-21600
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/ntv-white.png" group-title="НТВ",НТВ -7ч
+#EXTGRP:НТВ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8?version=2&offset=-25200
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/ntv-white.png" group-title="НТВ",НТВ -8ч
+#EXTGRP:НТВ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8?version=2&offset=-28800
+#EXTINF:0 tvg-logo="https://iptvx.one/icn/ntv-white.png" group-title="НТВ",НТВ -9ч
+#EXTGRP:НТВ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8?version=2&offset=-32400
+#EXTINF:0 tvg-id="ntv" group-title="НТВ",НТВ FD
+#EXTGRP:НТВ
+https://stream1.cinerama.uz/1023/tracks-v1a1/mono.m3u8
+#EXTINF:0 tvg-id="chnl-20057" tvg-logo="http://ru1.plist.link/plepg/img/channels/20057.png?6a6fb7eaed493" tvg-rec="0" group-title="НТВ",НТВ HD (Дубль)
+#EXTGRP:НТВ
+http://ru1.plist.link:3355/FGfpnUmovVu320057/index.m3u8?token=Y3LKAz0gQjpoCfYX_owCpd0TejfvMB4imKVv5fgPzmjemz4uBPS5ZVrfAidUBCY5.tg6457680141
+#EXTINF:0 tvg-id="162" tvg-logo="http://epg.one/img2/162.png" tvg-rec="0" group-title="НТВ",НТВ UHD
+#EXTGRP:НТВ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/19405/index.m3u8
+#EXTINF:0 tvg-id="chnl-568" tvg-logo="http://ru1.plist.link/plepg/img/channels/568.png?6a6fb7eaed72e" tvg-rec="3" group-title="НТВ",НТВ Xит
+#EXTGRP:НТВ
+http://ru1.plist.link:3355/FGfpnUmovVu9568/index.m3u8?token=Wqtr_JpAP_bIW9LlLmLMf4AHHMa8fPcPIqCu1tOZMOC6TtXz8SIFDEcrJbMLOKMZ.tg6457680141
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://cdn2-static.ntv.ru/home/schedule/2025/20251021/balabol_vse_vert.jpg" group-title="НТВ",НТВ Балаболᴴᴰ
+#EXTGRP:НТВ
+https://cdn-dvr.ntv.ru/Balabol/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0 tvg-id="Xntv-belarus" tvg-logo="https://iptv.pm/images/epg/7019.png?v1788020097" group-title="НТВ",НТВ Беларусь HD
+#EXTGRP:НТВ
+http://bel.seeetv.cc/play/51440/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 tvg-id="ntv-belarus" tvg-logo="https://iptvx.one/picons/ntv-belarus.png" group-title="НТВ",НТВ Беларусь 🇧🇾
+#EXTGRP:НТВ
+http://194.158.222.36:6107
+#EXTINF:0 tvg-id="ntv-mir" tvg-logo="http://cdn.server-iptv.live/logo/tv/ntv_world_ru.png" group-title="НТВ",НТВ Мир
+#EXTGRP:НТВ
+http://ott.server-iptv.live/2106/video.m3u8?token=S7A52C0737
+#EXTINF:0 tvg-id="ntv-mir" group-title="НТВ",НТВ Мир FD
+#EXTGRP:НТВ
+https://streaming.thestream.cyou/live/213-req_offset_28000000-req_window_0-1k_v5.m3u8
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://iptvcinema.ru/channels/ntvnevskiy.png" group-title="НТВ",НТВ Невскийᴴᴰ
+#EXTGRP:НТВ
+https://cdn-dvr.ntv.ru/Nevskiy/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0 tvg-rec="0" group-title="НТВ",НТВ Неизвестная Россия HD
+#EXTGRP:НТВ
+http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/16087/index.m3u8
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://iptvcinema.ru/channels/ntvperviyotdel.png" group-title="НТВ",НТВ Первый Отделᴴᴰ
+#EXTGRP:НТВ
+https://cdn-dvr.ntv.ru/Perviy_otdel/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0 tvg-id="1753" tvg-logo="http://epg.one/img2/1753.png" tvg-rec="3" group-title="НТВ",НТВ Право orig
+#EXTGRP:НТВ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9327/index.m3u8
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://cdn2-static.ntv.ru/home/schedule/2025/20251021/5minut_vert.jpg" group-title="НТВ",НТВ Пять минут тишиныᴴᴰ
+#EXTGRP:НТВ
+https://cdn-dvr.ntv.ru/5_minut_tishiny/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://iptvcinema.ru/channels/ntvpyos.png" group-title="НТВ",НТВ Пёсᴴᴰ
+#EXTGRP:НТВ
+https://cdn-dvr.ntv.ru/Pes/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0 tvg-logo="https://i.ibb.co/p6gZ2BXn/image-4.png" group-title="НТВ",НТВ Своя Играᴴᴰ
+#EXTGRP:НТВ
+https://cdn-dvr.ntv.ru/svoya_igra/tracks-v1a1/rewind-240.ts.m3u8
+#EXTINF:0 tvg-id="Xntv-serial" tvg-logo="https://iptv.pm/images/epg/7615.png?v1790243062" group-title="НТВ",НТВ Сериал HD
+#EXTGRP:НТВ
+http://bel.seeetv.cc/play/51735/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://iptv.pm/images/epg/7465.jpg?v1788953159" group-title="НТВ",НТВ Сериал Балабол
+#EXTGRP:НТВ
+http://bel.seeetv.cc/play/51662/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://iptv.pm/images/epg/15034.jpg?v1785505063" group-title="НТВ",НТВ Сериал Невский
+#EXTGRP:НТВ
+http://bel.seeetv.cc/play/15034/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://iptv.pm/images/epg/15035.jpg?v1785505146" group-title="НТВ",НТВ Сериал Первый Отде
+#EXTGRP:НТВ
+http://bel.seeetv.cc/play/15035/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://iptv.pm/images/epg/15038.jpg?v1785505218" group-title="НТВ",НТВ Сериал Пять Минут Тишины
+#EXTGRP:НТВ
+http://bel.seeetv.cc/play/15038/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://iptv.pm/images/epg/8053.jpg?v1793793146" group-title="НТВ",НТВ Сериал Пёс
+#EXTGRP:НТВ
+http://bel.seeetv.cc/play/51953/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://iptv.pm/images/epg/15036.jpg?v1785505126" group-title="НТВ",НТВ Сериал Скорая Помощь
+#EXTGRP:НТВ
+http://bel.seeetv.cc/play/15036/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://iptv.pm/images/epg/15033.jpg?v1785505012" group-title="НТВ",НТВ Сериал Шеф
+#EXTGRP:НТВ
+http://bel.seeetv.cc/play/15033/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/pes_llive.jpg" group-title="НТВ",НТВ Сериалы. Пёсᴴᴰ
+#EXTGRP:НТВ
+https://cdn-dvr.ntv.ru/Pes/tracks-v1a1/rewind-240.ts.m3u8
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/balabol_vse.jpg" group-title="НТВ",НТВ Сериалы.Балаболᴴᴰ
+#EXTGRP:НТВ
+https://cdn-dvr.ntv.ru/Balabol/tracks-v1a1/rewind-240.ts.m3u8
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/nevski_llive.jpg" group-title="НТВ",НТВ Сериалы.Невскийᴴᴰ
+#EXTGRP:НТВ
+https://cdn-dvr.ntv.ru/Nevskiy/tracks-v1a1/rewind-240.ts.m3u8
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/perv_otdel_llive.jpg" group-title="НТВ",НТВ Сериалы.Первый отделᴴᴰ
+#EXTGRP:НТВ
+https://cdn-dvr.ntv.ru/Perviy_otdel/tracks-v1a1/rewind-240.ts.m3u8
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/5minut_live.jpg" group-title="НТВ",НТВ Сериалы.Пять минут тишиныᴴᴰ
+#EXTGRP:НТВ
+https://cdn-dvr.ntv.ru/5_minut_tishiny/tracks-v1a1/rewind-240.ts.m3u8
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/skoraya_pom_llive.jpg" group-title="НТВ",НТВ Сериалы.Скорая помощьᴴᴰ
+#EXTGRP:НТВ
+https://cdn-dvr.ntv.ru/Skoraja_pomosh/tracks-v1a1/rewind-240.ts.m3u8
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://cdn2-static.ntv.ru/home/schedule/2018/20180703/sledstvie_veli.jpg" group-title="НТВ",НТВ Сериалы.Следствие велиᴴᴰ
+#EXTGRP:НТВ
+https://cdn-dvr.ntv.ru/sledstvie/tracks-v1a1/rewind-240.ts.m3u8
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/shef_llive.jpg" group-title="НТВ",НТВ Сериалы.Шефᴴᴰ
+#EXTGRP:НТВ
+https://cdn-dvr.ntv.ru/Shef/tracks-v1a1/rewind-240.ts.m3u8
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://iptvcinema.ru/channels/ntvskorayapomosh.png" group-title="НТВ",НТВ Скорая Помощьᴴᴰ
+#EXTGRP:НТВ
+https://cdn-dvr.ntv.ru/Skoraja_pomosh/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0 tvg-id="Xntv-sledstvie-veli" tvg-logo="https://iptv.pm/images/epg/15037.png?v1793992717" group-title="НТВ",НТВ Следствие вели
+#EXTGRP:НТВ
+http://bel.seeetv.cc/play/15037/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://iptvcinema.ru/channels/ntvsledveli.png" group-title="НТВ",НТВ Следствие велиᴴᴰ
+#EXTGRP:НТВ
+https://cdn-dvr.ntv.ru/sledstvie/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0 tvg-id="1755" tvg-logo="http://epg.one/img2/1755.png" tvg-rec="0" group-title="НТВ",НТВ Стиль HD
+#EXTGRP:НТВ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/20037/index.m3u8
+#EXTINF:0 tvg-rec="0" group-title="НТВ",НТВ Стиль жизни HD
+#EXTGRP:НТВ
+http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/20037/index.m3u8
+#EXTINF:0 tvg-id="no_epg_music" tvg-logo="https://pic.rutubelist.ru/video/2024-11-20/12/3e/123e13e18bc324a7cf4937f9f3c2dc95.jpg" group-title="НТВ",НТВ Ты Супер!ᴴᴰ
+#EXTGRP:НТВ
+https://cdn-dvr.ntv.ru/Super/tracks-v1a1/rewind-240.ts.m3u8
+#EXTINF:0 tvg-id="2041" tvg-logo="http://epg.one/img2/2041.png" tvg-rec="0" group-title="НТВ",НТВ Хит HD
+#EXTGRP:НТВ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/16062/index.m3u8
+#EXTINF:0 tvg-id="ntv-xit" group-title="НТВ",НТВ Хитᴴᴰ
+#EXTGRP:НТВ
+http://195.26.83.96:7029/play/a009
+#EXTINF:0 tvg-id="no_epg_cinema" tvg-logo="https://iptvcinema.ru/channels/ntvshef.png" group-title="НТВ",НТВ Шефᴴᴰ
+#EXTGRP:НТВ
+https://cdn-dvr.ntv.ru/Shef/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0 tvg-id="Xpes-ua" tvg-logo="https://iptv.pm/images/epg/51144.png?v1793993492" group-title="НТВ",Пес HD
+#EXTGRP:НТВ
+http://bel.seeetv.cc/play/51144/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 tvg-id="pes-i-ko" group-title="НТВ",Пес и Ко
+#EXTGRP:НТВ
+http://31.210.208.171:8080/pes_i_ko/index.m3u8?token=+W2MSER
+#EXTINF:0 tvg-logo="https://i.ibb.co/4gWrp0z5/image-4.png" group-title="НТВ",Песни о любви
+#EXTGRP:НТВ
+http://kinowalk.hopto.org/meteor_live
+#EXTINF:0 tvg-id="chnl-520" tvg-logo="http://ru1.plist.link/plepg/img/channels/520.png?6a6fb7eaedbc2" tvg-rec="3" group-title="НТВ",Пёс и Ко
+#EXTGRP:НТВ
+http://ru1.plist.link:3355/FGfpnUmovVu3520/index.m3u8?token=2S0JvAoRw1sCSyXTTe7VJ-5A8TDgj9wczgOuRpXOfEcXfzqZOiIlA024zN62_SH8.tg6457680141
+#EXTINF:0 tvg-id="88025" tvg-logo="http://epg.one/img/88025.png" tvg-rec="3" group-title="НТВ",Триколор Душевные песни
+#EXTGRP:НТВ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/33RWU7D7E7Z2VG/6001/index.m3u8
+#EXTINF:0 tvg-id="6355" tvg-logo="http://epg.one/img2/6355.png" tvg-rec="0" group-title="НТВ",Триколор Ментовские войны
+#EXTGRP:НТВ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BQETB7GS453AKA/18128/index.m3u8
+#EXTINF:0 tvg-id="6354" tvg-logo="http://epg.one/img2/6354.png" tvg-rec="0" group-title="НТВ",Триколор След
+#EXTGRP:НТВ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/LVFGLXHUW45A8PBECGUURD6K/18127/index.m3u8
+#EXTINF:0 group-title="НТВ",УЛИЦЫ РАЗБИТЫХ ФОНАРЕЙ
+#EXTGRP:НТВ
+https://live-mirror-19.ott.tricolor.tv/dtv/id1015_MSKSG-PVR-1--Kinozal27_SD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI1MjA0MDkwNTk0OTM0NSIsImV4cCI6MTc5NzMzNjE3MSwiaHdpZCI6ImYxY2I2OGZiZDVjMzI5NTA3ZGQ1ZjE2M2MzMjlkMjYyMDNhYmViZTc0M2YyOTc4ZmYwZDM2ZmRlMmJhMjE0ZGEiLCJsYXN0X3JlcV9kYXRlIjoxNzk2NzMxMzcxLCJzZXNzaW9uX2lkIjoiYzhlYmJhM2VkNDcxZmM0ZTkyNzhkYzBjMWJiYzkwNmYiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.eMHZKZepmodo3M2B2mJUk0Vm5j5Ho9w2sMgPMXkj6pw
+#EXTINF:0 group-title="НТВ",ЧебурТВ Глухарь
+#EXTGRP:НТВ
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3289/stream.m3u8
+#EXTINF:0 group-title="НТВ",ЧебурТВ Котопес
+#EXTGRP:НТВ
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3469/stream.m3u8
+#EXTINF:0 group-title="НТВ",ЧебурТВ Ментовские войны
+#EXTGRP:НТВ
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3586/stream.m3u8
+#EXTINF:0 group-title="НТВ",ЧебурТВ Невский
+#EXTGRP:НТВ
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3545/stream.m3u8
+#EXTINF:0 group-title="НТВ",ЧебурТв Пёс
+#EXTGRP:НТВ
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3290/stream.m3u8
+#EXTINF:0 group-title="НТВ",ЧебурТВ Сериалы НТВ
+#EXTGRP:НТВ
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3523/stream.m3u8
+#EXTINF:0 tvg-logo="https://static.tildacdn.net/tild6563-6331-4239-b637-636534616138/1_.jpg" group-title="Здоровье",1MED TVᴴᴰ
+#EXTGRP:Здоровье
+https://rq3qltxnbx1.a.trbcdn.net/livemaster/8hwxnq4s0v_efir0_tcode1080p/playlist.m3u8
+#EXTINF:0 group-title="Здоровье",Alisa tv Fitness
+#EXTGRP:Здоровье
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3167/stream.m3u8
+#EXTINF:0 tvg-id="2624" tvg-logo="http://epg.one/img2/2624.png" tvg-rec="3" group-title="Здоровье",ATV Fitness HD AM
+#EXTGRP:Здоровье
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BYLVWVF26T7ZPE/287/index.m3u8
+#EXTINF:0 tvg-id="93259" tvg-logo="http://epg.one/img2/93259.png" tvg-rec="0" group-title="Здоровье",BeautyZ HD IL
+#EXTGRP:Здоровье
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BYLVWVF26T7ZPE/32164/index.m3u8
+#EXTINF:0 tvg-id="8753" tvg-logo="http://epg.one/img2/8753.png" tvg-rec="0" group-title="Здоровье",CineMan Фитнес
+#EXTGRP:Здоровье
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/31629/index.m3u8
+#EXTINF:0 group-title="Здоровье",Discovery Home & Health
+#EXTGRP:Здоровье
+http://116.121.59.72:9981/stream/channel/27c9e271d5073054a43bd08ca9558d5d
+#EXTINF:0 tvg-id="Doctor.ru@SD" tvg-logo="https://i.imgur.com/VNirxxn.png" group-title="Здоровье",Doctor (1080p)
+#EXTGRP:Здоровье
+http://31.148.48.15/Doktor/index.m3u8
+#EXTINF:0 group-title="Здоровье",ETV Доктор Хаус
+#EXTGRP:Здоровье
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3119/stream.m3u8
+#EXTINF:0 tvg-id="1910" tvg-logo="http://epg.cdntv.online/img/1910.png" group-title="Здоровье",Fitness TV
+#EXTGRP:Здоровье
+http://cdntv.online/high/kf28bzwndi/1910.m3u8
+#EXTINF:0 tvg-id="XHealthChannel.il" tvg-logo="https://iptv.pm/images/ico/8400.png" tvg-rec="5" group-title="Здоровье",Health Channel
+#EXTGRP:Здоровье
+http://bel.seeetv.cc/play/1792/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 tvg-id="2709" tvg-logo="http://epg.one/img2/2709.png" tvg-rec="3" group-title="Здоровье",Health IL
+#EXTGRP:Здоровье
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BYLVWVF26T7ZPE/2378/index.m3u8
+#EXTINF:0 group-title="Здоровье",Home & Health HD
+#EXTGRP:Здоровье
+http://116.121.59.72:9981/stream/channel/43319dc32a0402d1ba93052507f3dbdf
+#EXTINF:0 group-title="Здоровье",Med Muzik
+#EXTGRP:Здоровье
+http://54.36.110.140/live3/live3.m3u8
+#EXTINF:0 tvg-id="oasis-doctorkto" group-title="Здоровье",Oasis Доктор кто
+#EXTGRP:Здоровье
+http://cdn.iptvcinema.ru/lb0/oasis_doctor_who_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:0 tvg-id="oasis-fitness" group-title="Здоровье",Oasis Фитнес
+#EXTGRP:Здоровье
+http://cdn.iptvcinema.ru/lb0/oasis_fitnes_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:0 tvg-logo="https://i.ibb.co/RH4H08S/1-SPECIALBOX.png" group-title="Здоровье",RELAX YOGA MUSIC
+#EXTGRP:Здоровье
+http://45.159.94.49:8080/play/live.php?mac=00:1A:79:AD:A9:35&stream=210295&extension=ts
+#EXTINF:0 tvg-id="6159" tvg-logo="http://epg.one/img2/6159.png" tvg-rec="0" group-title="Здоровье",VF Доктор Хаус
+#EXTGRP:Здоровье
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/17016/index.m3u8
+#EXTINF:0 tvg-id="doktor" group-title="Здоровье",Доктор FD
+#EXTGRP:Здоровье
+https://stream1.cinerama.uz/1409/tracks-v1a1/mono.m3u8
+#EXTINF:0 tvg-id="16" tvg-logo="http://epg.one/img2/16.png" tvg-rec="0" group-title="Здоровье",Доктор HD
+#EXTGRP:Здоровье
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/20013/index.m3u8
+#EXTINF:0 group-title="Здоровье",Доктор Кто
+#EXTGRP:Здоровье
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3222/stream.m3u8
+#EXTINF:0 tvg-id="zhivi" group-title="Здоровье",Живи
+#EXTGRP:Здоровье
+https://s06.watcher.uz/117/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb250cmFjdF9pZCI6MjcwMTc3LCJsb2dpbiI6InR2LTI3MDE3NyIsInRlbXBvcmFyeSI6ZmFsc2UsImlzX29hdXRoIjpmYWxzZSwiY3JlYXRlZF90aW1lIjoxNjUwMjgzMDI3fQ.LadLj4b6plIxTGCWntQQqsQGZ3R9EsvwhaXQd1sur2g%3A15
+#EXTINF:0 tvg-id="zhivi-aktivno" group-title="Здоровье",Живи Активно FD
+#EXTGRP:Здоровье
+https://tinyurl.com/TvZaTak05/1405/tracks-v1a1/mono.m3u8
+#EXTINF:0 tvg-id="5881" tvg-logo="http://epg.one/img2/5881.png" tvg-rec="0" group-title="Здоровье",Живи Активно HD
+#EXTGRP:Здоровье
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15143/index.m3u8
+#EXTINF:0 tvg-id="zhivi-aktivno" tvg-logo="http://epg.one/img2/5881.png" group-title="Здоровье",Живи Активноᴴᴰ
+#EXTGRP:Здоровье
+https://flussonic.mkpnet.ru/tv-fa810958620d77d8/video.m3u8
+#EXTINF:0 tvg-id="zhivi" group-title="Здоровье",Живи! FD
+#EXTGRP:Здоровье
+https://stream1.cinerama.uz/1419/tracks-v1a1/mono.m3u8
+#EXTINF:0 tvg-id="113" tvg-logo="http://epg.one/img2/113.png" tvg-rec="0" group-title="Здоровье",ЖИВИ! HD
+#EXTGRP:Здоровье
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/19252/index.m3u8
+#EXTINF:0 tvg-id="Xzal-01-tricolor" tvg-logo="https://iptv.pm/images/epg/2008.png?v1794132943" group-title="Здоровье",Зал 1 (Шерлок Холмс и доктор Ватсон)
+#EXTGRP:Здоровье
+http://bel.seeetv.cc/play/2008/F301A2FBAA375E3/video.m3u8
+#EXTINF:0 tvg-id="zdorovoe-tv" tvg-logo="http://only4.tv/ch/6265.png" group-title="Здоровье",Здоровое ТВ FD*
+#EXTGRP:Здоровье
+http://stream2.cinerama.uz/1428/index.m3u8
+#EXTINF:0 tvg-id="2449" tvg-logo="http://epg.one/img2/2449.png" tvg-rec="3" group-title="Здоровье",Здоровое ТВ orig
+#EXTGRP:Здоровье
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9113/index.m3u8
+#EXTINF:0 tvg-id="349" tvg-logo="http://epg.cdntv.online/img/349.png" group-title="Здоровье",Психология 21
+#EXTGRP:Здоровье
+http://cdntv.online/high/kf28bzwndi/349.m3u8
+#EXTINF:0 tvg-id="2450" tvg-logo="http://epg.one/img2/2450.png" tvg-rec="3" group-title="Здоровье",Психология orig
+#EXTGRP:Здоровье
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9114/index.m3u8
+#EXTINF:0 tvg-id="6353" tvg-logo="http://epg.one/img2/6353.png" tvg-rec="0" group-title="Здоровье",Триколор Шерлок Холмс и доктор Ватсон
+#EXTGRP:Здоровье
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BQETB7GS453AKA/18126/index.m3u8
+#EXTINF:0 group-title="Здоровье",ЧебурТВ Доктор Кто
+#EXTGRP:Здоровье
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3531/stream.m3u8
+#EXTINF:0 group-title="Здоровье",ЧебурТв Доктор Хаус
+#EXTGRP:Здоровье
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3437/stream.m3u8
+#EXTINF:0 group-title="Здоровье",ЧебурТВ Доктор Хэрроу
+#EXTGRP:Здоровье
+http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3602/stream.m3u8
 #EXTINF:0 tvg-id="2021" tvg-logo="http://epg.one/img2/2021.png" tvg-rec="3" group-title="Эротика",Brazzers TV Europe Россия
 #EXTGRP:Эротика
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/910/index.m3u8
@@ -626,793 +1439,3 @@ http://bde.seeetv.cc/107/video.m3u8?token=29D3267779BF260
 #EXTINF:0 tvg-name="Anal" group-title="Эротика",Anal
 #EXTGRP:Эротика
 http://bde.seeetv.cc/51455/video.m3u8?token=29D3267779BF260
-#EXTM3U url-tvg="http://epg.one/epg.xml.gz"
-#EXTINF:0 group-title="ТНТ",AlisaTv Tnt
-#EXTGRP:ТНТ
-http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3148/stream.m3u8
-#EXTINF:0 group-title="ТНТ",AlisaTv СашаТаня
-#EXTGRP:ТНТ
-http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3098/stream.m3u8
-#EXTINF:0 group-title="ТНТ",Oasis СашаТаня
-#EXTGRP:ТНТ
-http://cdn.iptvcinema.ru/lb0/oasis_sasha_tanya_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
-#EXTINF:0 tvg-id="2260" tvg-logo="http://epg.cdntv.online/img/2260.png" group-title="ТНТ",Play-x Игра (тнт) HD
-#EXTGRP:ТНТ
-http://cdntv.online/high/kf28bzwndi/2260.m3u8
-#EXTINF:0 tvg-id="4694" tvg-logo="http://epg.one/img2/4694.png" tvg-rec="7" group-title="ТНТ",StrahTV Интерны ТВ
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/11060/index.m3u8
-#EXTINF:0 tvg-id="8799" tvg-logo="http://epg.one/img2/8799.png" tvg-rec="0" group-title="ТНТ",StrahTV Ольга HD
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/31718/index.m3u8
-#EXTINF:0 tvg-id="4697" tvg-logo="http://epg.one/img2/4697.png" tvg-rec="7" group-title="ТНТ",StrahTV Универ ТВ
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/11063/index.m3u8
-#EXTINF:0 group-title="ТНТ",Susuz Универ
-#EXTGRP:ТНТ
-http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3244/stream.m3u8
-#EXTINF:0 tvg-id="TNT.ru@SD" tvg-logo="https://i.imgur.com/T4A6rEI.png" group-title="ТНТ",TNT (Russia) (576p)
-#EXTGRP:ТНТ
-http://stream.mcquack.net/135/index.m3u8
-#EXTINF:0 tvg-id="TNT.ru@HD" tvg-logo="https://i.imgur.com/T4A6rEI.png" group-title="ТНТ",TNT (Russia) HD (1080p)
-#EXTGRP:ТНТ
-http://45.153.24.78/TNT/index.m3u8
-#EXTINF:0 tvg-id="2343" tvg-logo="http://epg.one/img2/2343.png" tvg-rec="3" group-title="ТНТ",TNT HD US
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BYLVWVF26T7ZPE/1102/index.m3u8
-#EXTINF:0 tvg-logo="https://cassy.tv/epglogo/streams/nologo.png" group-title="ТНТ",TNT Novelas
-#EXTGRP:ТНТ
-http://bel.seeetv.cc/play/51599/B190F37A22762A4/video.m3u8
-#EXTINF:0 group-title="ТНТ",TNT Series HD
-#EXTGRP:ТНТ
-http://116.121.59.72:9981/stream/channel/03d0f07cdf30016ba393a0e9f5529327
-#EXTINF:0 tvg-id="Xbt-sport1" tvg-logo="https://cassy.tv/epglogo/streams/5319.png" group-title="ТНТ",TNT Sport 1 FHD 50fps
-#EXTGRP:ТНТ
-http://bel.seeetv.cc/play/52076/B190F37A22762A4/video.m3u8
-#EXTINF:0 tvg-id="Xbt-sport2" tvg-logo="https://cassy.tv/epglogo/streams/5320.png" group-title="ТНТ",TNT Sport 2 FHD 50fps
-#EXTGRP:ТНТ
-http://bel.seeetv.cc/play/52075/B190F37A22762A4/video.m3u8
-#EXTINF:0 tvg-id="Xbt-sport3" tvg-logo="https://cassy.tv/epglogo/streams/5321.png" group-title="ТНТ",TNT Sport 3 FHD 50fps
-#EXTGRP:ТНТ
-http://bel.seeetv.cc/play/52074/B190F37A22762A4/video.m3u8
-#EXTINF:0 tvg-id="Xbt-sport4" tvg-logo="https://cassy.tv/epglogo/streams/5322.png" group-title="ТНТ",TNT Sport 4 FHD 50fps
-#EXTGRP:ТНТ
-http://bel.seeetv.cc/play/51529/B190F37A22762A4/video.m3u8
-#EXTINF:0 tvg-id="2889" tvg-logo="http://epg.one/img2/2889.png" tvg-rec="3" group-title="ТНТ",TNT Sports 1 FHD UK
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BYLVWVF26T7ZPE/2505/index.m3u8
-#EXTINF:0 tvg-id="2890" tvg-logo="http://epg.one/img2/2890.png" tvg-rec="3" group-title="ТНТ",TNT Sports 2 HD UK
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BYLVWVF26T7ZPE/2506/index.m3u8
-#EXTINF:0 tvg-id="3560" tvg-logo="http://epg.one/img2/3560.png" tvg-rec="3" group-title="ТНТ",TNT Sports 3 HD UK
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/6564/index.m3u8
-#EXTINF:0 tvg-id="6507" tvg-logo="http://epg.one/img2/6507.png" tvg-rec="0" group-title="ТНТ",TNT Sports 4 HD UK
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/Q8NQ4K4NST5Q3E3SXR6E8D9F/19054/index.m3u8
-#EXTINF:0 tvg-id="TNT4.ru@SD" tvg-logo="https://i.imgur.com/gBokU5i.png" group-title="ТНТ",TNT4 (576p)
-#EXTGRP:ТНТ
-http://flussonic.linkintel.ru/tnt4/index.m3u8
-#EXTINF:0 tvg-id="6153" tvg-logo="http://epg.one/img2/6153.png" tvg-rec="0" group-title="ТНТ",VF Наша Раша
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/17010/index.m3u8
-#EXTINF:0 tvg-id="6706" tvg-logo="http://epg.one/img2/6706.png" tvg-rec="0" group-title="ТНТ",VF Однажды в России
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/19286/index.m3u8
-#EXTINF:0 tvg-id="6158" tvg-logo="http://epg.one/img2/6158.png" tvg-rec="0" group-title="ТНТ",VF Реальные пацаны
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/17015/index.m3u8
-#EXTINF:0 tvg-id="6151" tvg-logo="http://epg.one/img2/6151.png" tvg-rec="0" group-title="ТНТ",VF СашаТаня
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/17008/index.m3u8
-#EXTINF:0 tvg-id="5197" tvg-logo="http://epg.one/img2/5197.png" tvg-rec="0" group-title="ТНТ",VF Универ
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/13084/index.m3u8
-#EXTINF:0 tvg-id="6156" tvg-logo="http://epg.one/img2/6156.png" tvg-rec="0" group-title="ТНТ",VF Универ новая общага
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/17013/index.m3u8
-#EXTINF:0 tvg-id="2836" tvg-logo="http://epg.one/img2/2836.png" tvg-rec="3" group-title="ТНТ",Камеди HD orig
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9091/index.m3u8
-#EXTINF:0 tvg-id="kamedi" group-title="ТНТ",Камедиᴴᴰ
-#EXTGRP:ТНТ
-http://188.134.7.215:4022/udp/235.10.10.160:1234
-#EXTINF:0 group-title="ТНТ",Колобок Универ
-#EXTGRP:ТНТ
-http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3477/stream.m3u8
-#EXTINF:0 group-title="ТНТ",Ольга Аросева
-#EXTGRP:ТНТ
-https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/high-wide/210/432.mp4
-#EXTINF:0 tvg-id="simpleTVFakeEpgId" tvg-logo="https://suzukantv.at.ua/LOGO/mediateka.png" group-title="ТНТ",Ольга Аросева. Королева интриг
-#EXTGRP:ТНТ
-https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/hd1440/215/102.mp4
-#EXTINF:0 tvg-logo="https://suzukantv.at.ua/LOGO/mediateka.png" group-title="ТНТ",Ольга Аросева. Расплата за успех
-#EXTGRP:ТНТ
-https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/hd1440/183/305.mp4
-#EXTINF:0 tvg-id="tnt-pl4" tvg-logo="https://oktv.uz/Channels/ch_27.png" group-title="ТНТ",ТНТ ( +4) FD
-#EXTGRP:ТНТ
-https://streaming.televizor-24-tochka.ru/live/38.m3u8
-#EXTINF:0 tvg-id="353" tvg-logo="http://epg.one/img2/353.png" tvg-rec="0" group-title="ТНТ",ТНТ +0 (Белгород)
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15428/index.m3u8
-#EXTINF:0 tvg-id="353" tvg-logo="http://epg.one/img2/353.png" tvg-rec="0" group-title="ТНТ",ТНТ +0 (Липецк)
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15374/index.m3u8
-#EXTINF:0 tvg-id="353" tvg-logo="http://epg.one/img2/353.png" tvg-rec="0" group-title="ТНТ",ТНТ +0 (Невинномысск)
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15332/index.m3u8
-#EXTINF:0 tvg-id="353" tvg-logo="http://epg.one/img2/353.png" tvg-rec="0" group-title="ТНТ",ТНТ +0 (Тамбов)
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15473/index.m3u8
-#EXTINF:0 tvg-id="353" tvg-logo="http://epg.one/img2/353.png" tvg-rec="0" group-title="ТНТ",ТНТ +0 (Элиста)
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15460/index.m3u8
-#EXTINF:0 tvg-id="tnt-pl2" tvg-logo="http://cdn.server-iptv.live/logo/tv/tnt-pl2.png" group-title="ТНТ",ТНТ +2
-#EXTGRP:ТНТ
-http://ott.server-iptv.live/186/video.m3u8?token=S7A52C0737
-#EXTINF:0 tvg-id="3022" tvg-logo="http://epg.one/img2/3022.png" tvg-rec="0" group-title="ТНТ",ТНТ +2 (Белорецк)
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15462/index.m3u8
-#EXTINF:0 tvg-id="3022" tvg-logo="http://epg.one/img2/3022.png" tvg-rec="0" group-title="ТНТ",ТНТ +2 (Нефтекамск)
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15485/index.m3u8
-#EXTINF:0 tvg-id="3022" tvg-logo="http://epg.one/img2/3022.png" tvg-rec="0" group-title="ТНТ",ТНТ +2 (Уфа)
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15304/index.m3u8
-#EXTINF:0 tvg-id="3023" tvg-logo="http://epg.one/img2/3023.png" tvg-rec="0" group-title="ТНТ",ТНТ +3 (Омск)
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15383/index.m3u8
-#EXTINF:0 tvg-id="tnt-pl4" tvg-logo="http://cdn.server-iptv.live/logo/tv/tnt-pl4.png" group-title="ТНТ",ТНТ +4
-#EXTGRP:ТНТ
-http://ott.server-iptv.live/174/video.m3u8?token=S7A52C0737
-#EXTINF:0 tvg-id="3023" tvg-logo="http://epg.one/img2/3023.png" tvg-rec="0" group-title="ТНТ",ТНТ +4 (Алтай)
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15298/index.m3u8
-#EXTINF:0 tvg-id="3023" tvg-logo="http://epg.one/img2/3023.png" tvg-rec="0" group-title="ТНТ",ТНТ +4 (Томск)
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15398/index.m3u8
-#EXTINF:0 tvg-id="353" tvg-logo="http://epg.one/img2/353.png" tvg-rec="0" group-title="ТНТ",ТНТ +5 (Иркутск)
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BQETB7GS453AKA/15357/index.m3u8
-#EXTINF:0 tvg-id="chnl-397" tvg-logo="http://ru1.plist.link/plepg/img/channels/397.png?6a6fb7eaed493" tvg-rec="3" group-title="ТНТ",ТНТ +6
-#EXTGRP:ТНТ
-http://ru1.plist.link:3355/FGfpnUmovVu7397/index.m3u8?token=Y3LKAz0gQjpoCfYX_owCpWt7-h5lNmnOKxelJNbPsizCf5nNcSEcEu25w4-CNI6x.tg6457680141
-#EXTINF:0 tvg-id="tnt-pl7" tvg-logo="http://cdn.server-iptv.live/logo/tv/tnt-pl7.png" group-title="ТНТ",ТНТ +7
-#EXTGRP:ТНТ
-http://ott.server-iptv.live/197/video.m3u8?token=S7A52C0737
-#EXTINF:0 tvg-id="3024" tvg-logo="http://epg.one/img2/3024.png" tvg-rec="0" group-title="ТНТ",ТНТ +7 (Владивосток)
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15350/index.m3u8
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -10ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-36000
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -11ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-39600
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -12ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-43200
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -13ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-46800
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -14ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-50400
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -15ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-57600
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -16ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-61200
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -1ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-3600
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -2ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-7200
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -3ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-10800
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -4ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-14400
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -5ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-18000
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -6ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-21600
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -7ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-25200
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -8ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-28800
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt.png" group-title="ТНТ",ТНТ -9ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2&offset=-32400
-#EXTINF:0 tvg-id="tnt-int-eu" tvg-logo="https://iptvx.one/picons/tnt-int-eu.png" group-title="ТНТ",ТНТ International (Европа)
-#EXTGRP:ТНТ
-http://91.228.35.249:8001/1:0:1:6a7:3138:13e:820000:0:0:0:
-#EXTINF:0 tvg-id="5692" tvg-logo="http://epg.one/img2/5692.png" tvg-rec="0" group-title="ТНТ",ТНТ International HD
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15230/index.m3u8
-#EXTINF:0 tvg-id="chnl-716" tvg-logo="http://ru1.plist.link/plepg/img/channels/716.png?6a6fb7eaed62f" tvg-rec="0" group-title="ТНТ",ТНТ Music HD
-#EXTGRP:ТНТ
-http://ru1.plist.link:3355/FGfpnUmovVu6716/index.m3u8?token=Z2WiYdNOX1raxSby5DNtkCnO7_3xyeB_0RogmBtamOgAuT7vkobZTwcch5V0VQ5r.tg6457680141
-#EXTINF:0 tvg-logo="https://i.imgur.com/sz9gTTr.png" group-title="ТНТ",ТНТ Music Radio
-#EXTGRP:ТНТ
-https://tntradio.hostingradio.ru:8027/tntradio128.mp3
-#EXTINF:0 tvg-id="353" tvg-logo="http://epg.one/img2/353.png" tvg-rec="0" group-title="ТНТ",ТНТ UHD
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/19238/index.m3u8
-#EXTINF:0 tvg-id="tnt4-pl2" tvg-logo="http://cdn.server-iptv.live/logo/tv/tnt4-pl2.png" group-title="ТНТ",ТНТ4 (+2)
-#EXTGRP:ТНТ
-http://ott.server-iptv.live/158/video.m3u8?token=S7A52C0737
-#EXTINF:0 tvg-id="tnt4-pl4" tvg-logo="http://cdn.server-iptv.live/logo/tv/tnt4-pl4.png" group-title="ТНТ",ТНТ4 (+4)
-#EXTGRP:ТНТ
-http://ott.server-iptv.live/157/video.m3u8?token=S7A52C0737
-#EXTINF:0 tvg-id="tnt4-pl7" tvg-logo="http://cdn.server-iptv.live/logo/tv/tnt4-pl7.png" group-title="ТНТ",ТНТ4 (+7)
-#EXTGRP:ТНТ
-http://ott.server-iptv.live/154/video.m3u8?token=S7A52C0737
-#EXTINF:0 tvg-id="1649" tvg-logo="http://epg.one/img2/1649.png" tvg-rec="0" group-title="ТНТ",ТНТ4 +0 (Тамбов)
-#EXTGRP:ТНТ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15401/index.m3u8
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -10ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-36000
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -11ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-39600
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -12ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-43200
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -13ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-46800
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -14ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-50400
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -15ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-57600
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -16ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-61200
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -1ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-3600
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -2ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-7200
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -3ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-10800
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -4ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-14400
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -5ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-18000
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -6ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-21600
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -7ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-25200
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -8ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-28800
-#EXTINF:0 tvg-logo="https://iptvx.one/icn/tnt4.png" group-title="ТНТ",ТНТ4 -9ч
-#EXTGRP:ТНТ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2&offset=-32400
-#EXTINF:0 tvg-id="tnt4" tvg-logo="http://cdn.server-iptv.live/logo/tv/tnt4-ru.png" group-title="ТНТ",ТНТ4 HD
-#EXTGRP:ТНТ
-http://ott.server-iptv.live/0121/video.m3u8?token=S7A52C0737
-#EXTINF:0 tvg-id="univer-tv" tvg-logo="http://fe-vlg.svc.iptv.rt.ru/images/broadcastChannel1478000373926.png" group-title="ТНТ",Универ-ТВ
-#EXTGRP:ТНТ
-https://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R04_UNIVER/variant.m3u8
-#EXTINF:0 group-title="ТНТ",ЧебурТВ Интерны
-#EXTGRP:ТНТ
-http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3353/stream.m3u8
-#EXTINF:0 group-title="ТНТ",ЧебурТв Ольга
-#EXTGRP:ТНТ
-http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3379/stream.m3u8
-#EXTINF:0 group-title="ТНТ",ЧебурТВ Реальные пацаны
-#EXTGRP:ТНТ
-http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3563/stream.m3u8
-#EXTINF:0 group-title="ТНТ",ЧебурТВ СашаТаня
-#EXTGRP:ТНТ
-http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3470/stream.m3u8
-#EXTINF:0 group-title="ТНТ",ЧебурТВ Сериалы ТНТ
-#EXTGRP:ТНТ
-http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3528/stream.m3u8
-#EXTINF:0 tvg-id="Xbeetv-vd" tvg-logo="https://iptv.pm/images/epg/7783.png?v1791455583" group-title="НТН",BeeTV Вещдок
-#EXTGRP:НТН
-http://bel.seeetv.cc/play/51819/F301A2FBAA375E3/video.m3u8
-#EXTINF:0 tvg-id="Xno_epg" tvg-logo="https://iptv.pm/images/ico/vechdok.png" group-title="НТН",Вещдок HD
-#EXTGRP:НТН
-http://bel.seeetv.cc/play/6145/F301A2FBAA375E3/video.m3u8
-#EXTINF:0 tvg-id="Xvipadkovii-svidok-hd" tvg-logo="https://iptv.pm/images/epg/15013.png?v1789203303" group-title="НТН",Випадковий Свідок
-#EXTGRP:НТН
-http://bel.seeetv.cc/play/15013/F301A2FBAA375E3/video.m3u8
-#EXTINF:0 tvg-id="ntn24" group-title="НТН",НТН 24
-#EXTGRP:НТН
-https://rt-sib-nsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_NSK_NTN24/variant.m3u8
-#EXTINF:0 tvg-id="ntn-ua" tvg-logo="http://cdn.server-iptv.live/logo/tv/ntn_ua.png" group-title="НТН",НТН HD UA
-#EXTGRP:НТН
-http://ott.server-iptv.live/318/video.m3u8?token=S7A52C0737
-#EXTINF:0 tvg-id="Xno_epg" tvg-logo="https://iptv.pm/images/epg/51657.png?v1789204141" group-title="НТН",Речдок Велика Справа
-#EXTGRP:НТН
-http://bel.seeetv.cc/play/51657/F301A2FBAA375E3/video.m3u8
-#EXTINF:0 tvg-logo="https://m.cdntv.online/tvg-logo/3z2tyixwanvb/DoctorNow.jpg" group-title="Здоровье",007 Доктор Ноу (1962)
-#EXTGRP:Здоровье
-https://m.cdntv.online/f/3z2tyixwanvb/007_DrNo_1962.m3u8
-#EXTINF:0 tvg-logo="https://m.cdntv.online/tvg-logo/3z2tyixwanvb/ZhiviIDayUmeretj.jpg" group-title="Здоровье",007 Живи и дай умереть (1973)
-#EXTGRP:Здоровье
-https://m.cdntv.online/f/3z2tyixwanvb/007_Live_And_Let_Die_1973.m3u8
-#EXTINF:0 tvg-logo="https://static.tildacdn.net/tild6563-6331-4239-b637-636534616138/1_.jpg" group-title="Здоровье",1MED TVᴴᴰ
-#EXTGRP:Здоровье
-https://rq3qltxnbx1.a.trbcdn.net/livemaster/8hwxnq4s0v_efir0_tcode1080p/playlist.m3u8
-#EXTINF:0 group-title="Здоровье",[10-11-2026 15:07:04.420] [Info] [ApiHealthChecker]Start downloading fallback json from
-#EXTGRP:Здоровье
-https://r-push.org/desktop/healthcheck.json
-#EXTINF:0 group-title="Здоровье",Alisa tv Fitness
-#EXTGRP:Здоровье
-http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3167/stream.m3u8
-#EXTINF:0 tvg-id="2624" tvg-logo="http://epg.one/img2/2624.png" tvg-rec="3" group-title="Здоровье",ATV Fitness HD AM
-#EXTGRP:Здоровье
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BYLVWVF26T7ZPE/287/index.m3u8
-#EXTINF:0 tvg-id="93259" tvg-logo="http://epg.one/img2/93259.png" tvg-rec="0" group-title="Здоровье",BeautyZ HD IL
-#EXTGRP:Здоровье
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BYLVWVF26T7ZPE/32164/index.m3u8
-#EXTINF:0 tvg-id="8753" tvg-logo="http://epg.one/img2/8753.png" tvg-rec="0" group-title="Здоровье",CineMan Фитнес
-#EXTGRP:Здоровье
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/31629/index.m3u8
-#EXTINF:0 group-title="Здоровье",Discovery Home & Health
-#EXTGRP:Здоровье
-http://116.121.59.72:9981/stream/channel/27c9e271d5073054a43bd08ca9558d5d
-#EXTINF:0 tvg-id="Doctor.ru@SD" tvg-logo="https://i.imgur.com/VNirxxn.png" group-title="Здоровье",Doctor (1080p)
-#EXTGRP:Здоровье
-http://31.148.48.15/Doktor/index.m3u8
-#EXTINF:0 group-title="Здоровье",ETV Доктор Хаус
-#EXTGRP:Здоровье
-http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3119/stream.m3u8
-#EXTINF:0 tvg-id="1910" tvg-logo="http://epg.cdntv.online/img/1910.png" group-title="Здоровье",Fitness TV
-#EXTGRP:Здоровье
-http://cdntv.online/high/kf28bzwndi/1910.m3u8
-#EXTINF:0 tvg-id="XHealthChannel.il" tvg-logo="https://iptv.pm/images/ico/8400.png" tvg-rec="5" group-title="Здоровье",Health Channel
-#EXTGRP:Здоровье
-http://bel.seeetv.cc/play/1792/F301A2FBAA375E3/video.m3u8
-#EXTINF:0 tvg-id="2709" tvg-logo="http://epg.one/img2/2709.png" tvg-rec="3" group-title="Здоровье",Health IL
-#EXTGRP:Здоровье
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BYLVWVF26T7ZPE/2378/index.m3u8
-#EXTINF:0 group-title="Здоровье",Home & Health HD
-#EXTGRP:Здоровье
-http://116.121.59.72:9981/stream/channel/43319dc32a0402d1ba93052507f3dbdf
-#EXTINF:0 group-title="Здоровье",Med Muzik
-#EXTGRP:Здоровье
-http://54.36.110.140/live3/live3.m3u8
-#EXTINF:0 tvg-logo="https://uzbeklar.biz/uploads/posts/2024-10/1728722564_mehmet.jpg" group-title="Здоровье",Mehmed 1 qism
-#EXTGRP:Здоровье
-https://files.uzbeklar.biz/film2/mehmed/1qism.mp4
-#EXTINF:0 tvg-logo="https://uzbeklar.biz/uploads/posts/2024-10/1728722564_mehmet.jpg" group-title="Здоровье",Mehmed 2 qism
-#EXTGRP:Здоровье
-https://files.uzbeklar.biz/film2/mehmed/2qism.mp4
-#EXTINF:0 tvg-logo="https://uzbeklar.biz/uploads/posts/2024-10/1728722564_mehmet.jpg" group-title="Здоровье",Mehmed 3 qism
-#EXTGRP:Здоровье
-https://files.uzbeklar.biz/film2/mehmed/3qism.mp4
-#EXTINF:0 tvg-logo="https://uzbeklar.biz/uploads/posts/2024-10/1728722564_mehmet.jpg" group-title="Здоровье",Mehmed 4 qism
-#EXTGRP:Здоровье
-https://files.uzbeklar.biz/film2/mehmed/4qism.mp4
-#EXTINF:0 tvg-logo="https://uzbeklar.biz/uploads/posts/2024-10/1728722564_mehmet.jpg" group-title="Здоровье",Mehmed 5 qism
-#EXTGRP:Здоровье
-https://files.uzbeklar.biz/film2/mehmed/5qism.mp4
-#EXTINF:0 tvg-logo="https://uzbeklar.biz/uploads/posts/2024-10/1728722564_mehmet.jpg" group-title="Здоровье",Mehmed 6 qism
-#EXTGRP:Здоровье
-https://files.uzbeklar.biz/film2/mehmed/6qism.mp4
-#EXTINF:0 tvg-logo="https://daxshat.net/uploads/posts/2021-08/1627970348_5as6q.jpg" group-title="Здоровье",Mo'jizaviy Aslahalar 4: Kung Fu Yoga HD Uzbek tilida Tarjima kino Skachat 2017
-#EXTGRP:Здоровье
-https://kxcdn.ru/Mojizaviy_Aslahalar_4_Kung_fu_Yoga_2017_HD_Daxshat.Tv.mp4
-#EXTINF:0 tvg-id="oasis-doctorkto" group-title="Здоровье",Oasis Доктор кто
-#EXTGRP:Здоровье
-http://cdn.iptvcinema.ru/lb0/oasis_doctor_who_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
-#EXTINF:0 tvg-id="oasis-fitness" group-title="Здоровье",Oasis Фитнес
-#EXTGRP:Здоровье
-http://cdn.iptvcinema.ru/lb0/oasis_fitnes_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
-#EXTINF:0 tvg-logo="https://daxshat.net/uploads/posts/2023-04/1681237201_41088s.jpg" group-title="Здоровье",Po‘lat Alkimyogar: Chandiqlining Qasosi 2022 HD Uzbek tilida Tarjima kino Skachat
-#EXTGRP:Здоровье
-https://kxcdn.ru/Polat_alkimyogar_Chandiqlining_qasosi_2022_HD_Daxshat.Net.mp4
-#EXTINF:0 tvg-logo="https://i.ibb.co/RH4H08S/1-SPECIALBOX.png" group-title="Здоровье",RELAX YOGA MUSIC
-#EXTGRP:Здоровье
-http://45.159.94.49:8080/play/live.php?mac=00:1A:79:AD:A9:35&stream=210295&extension=ts
-#EXTINF:0 group-title="Здоровье",Ru - Major Grom: Plague Doctor (2021)
-#EXTGRP:Здоровье
-http://hottest.vip:80/play/movie.php?mac=00:1A:79:B4:F1:2F&stream=816427.mkv&play_token=Y0Kj1ceTou&type=movie
-#EXTINF:0 tvg-id="6159" tvg-logo="http://epg.one/img2/6159.png" tvg-rec="0" group-title="Здоровье",VF Доктор Хаус
-#EXTGRP:Здоровье
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/17016/index.m3u8
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 1-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2035-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 10-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2017-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 11-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2018-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 12-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2019-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 13-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%202-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 14-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2020-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 15-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2021-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 16-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2022-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 17-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2023-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 18-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2024-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 19-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2025-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 2-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%201-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 20-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2026-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 21-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2027-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 22-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2028-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 23-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2029-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 24-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%203-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 25-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2030-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 26-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2031-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 27-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2032-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 28-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2033-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 29-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2034-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 3-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2010-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 30-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2036-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 31-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2037-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 32-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2038-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 33-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2039-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 34-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%204-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 35-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2040-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 36-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2041-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 37-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2042-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 38-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2043-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 39-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2044-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 4-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2011-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 40-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2045-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 41-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2046-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 42-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2047-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 43-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2048-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 44-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2049-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 45-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%205-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 46-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2050-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 47-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2051-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 48-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2052-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 49-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2053-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 5-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2012-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 50-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2054-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 51-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2055-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 52-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2056-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 53-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2057-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 54-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2058-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 55-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2059-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 56-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%206-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 57-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2060-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 58-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2061-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 59-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2062-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 6-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2013-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 60-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2063-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 61-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2064-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 62-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2065-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 63-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2066-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 64-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2067-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 65-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2068-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 66-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2069-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 67-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%207-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 68-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2070-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 69-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2071-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 7-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2014-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 70-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2072-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 71-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2073-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 72-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2074-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 73-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2075-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 74-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2076-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 75-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2077-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 76-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2078-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 77-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2079-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 78-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%208-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 79-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2080-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 8-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2015-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 80-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2081-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 81-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2082-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 82-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2083-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 83-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2084-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 84-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2085-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 85-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2086-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 86-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2087-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 87-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%209-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 tvg-logo="https://asilmedia.org/uploads/mini/fullstory/15/c4876f3e83c7b43b1a979f988eb9f8.webp" group-title="Здоровье",Yomonlik dunyoga ustun bo'lolmas 1Fasl 9-Qism
-#EXTGRP:Здоровье
-https://fayllar1.ru/15/hdd1/kinolar/seriallar/Yomonlik%20dunyoga%20ustun%20bo%27lolmas/Yomonlik%20dunyoga%20ustun%20bo%27lolmas%2016-qism%20Turk%20seriali%20O%27zbek%20tilida%20%28asilmedia.net%29.mp4
-#EXTINF:0 group-title="Здоровье",Врачи-убийцы
-#EXTGRP:Здоровье
-https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/high-wide/208/507.mp4
-#EXTINF:0 tvg-logo="https://m.cdntv.online/tvg-logo/3z2tyixwanvb/DobryyDoktor.jpg" group-title="Здоровье",Добрый доктор (2025)
-#EXTGRP:Здоровье
-https://m.cdntv.online/f/3z2tyixwanvb/DobryyDoktor.m3u8
-#EXTINF:0 tvg-id="doktor" group-title="Здоровье",Доктор FD
-#EXTGRP:Здоровье
-https://stream1.cinerama.uz/1409/tracks-v1a1/mono.m3u8
-#EXTINF:0 tvg-id="16" tvg-logo="http://epg.one/img2/16.png" tvg-rec="0" group-title="Здоровье",Доктор HD
-#EXTGRP:Здоровье
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/20013/index.m3u8
-#EXTINF:0 tvg-logo="https://m.cdntv.online/tvg-logo/3z2tyixwanvb/DoctorGaf.jpg" group-title="Здоровье",Доктор Гаф (2026)
-#EXTGRP:Здоровье
-https://m.cdntv.online/f/3z2tyixwanvb/DoctorGaf.m3u8
-#EXTINF:0 tvg-logo="https://m.cdntv.online/tvg-logo/3z2tyixwanvb/DoctorJekyll.jpg" group-title="Здоровье",Доктор Джекилл (2023)
-#EXTGRP:Здоровье
-https://m.cdntv.online/f/3z2tyixwanvb/DoctorJekyll.m3u8
-#EXTINF:0 tvg-logo="https://m.cdntv.online/tvg-logo/3z2tyixwanvb/DoktorDinisavrov.jpg" group-title="Здоровье",Доктор динозавров (2025)
-#EXTGRP:Здоровье
-https://m.cdntv.online/f/3z2tyixwanvb/DoktorDinisavrov.m3u8
-#EXTINF:0 tvg-logo="https://m.cdntv.online/tvg-logo/3z2tyixwanvb/DrDolittle.jpg" group-title="Здоровье",Доктор Дулиттл (1998)
-#EXTGRP:Здоровье
-https://m.cdntv.online/f/3z2tyixwanvb/DrDolittle.m3u8
-#EXTINF:0 tvg-logo="https://m.cdntv.online/tvg-logo/3z2tyixwanvb/DrDolittle2.jpg" group-title="Здоровье",Доктор Дулиттл 2 (2001)
-#EXTGRP:Здоровье
-https://m.cdntv.online/f/3z2tyixwanvb/DrDolittle2.m3u8
-#EXTINF:0 group-title="Здоровье",Доктор Кто
-#EXTGRP:Здоровье
-http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3222/stream.m3u8
-#EXTINF:0 tvg-logo="https://m.cdntv.online/tvg-logo/3z2tyixwanvb/DoctorLiza.jpg" group-title="Здоровье",Доктор Лиза (2020)
-#EXTGRP:Здоровье
-https://m.cdntv.online/f/3z2tyixwanvb/Doctor_Liza_2020.m3u8
-#EXTINF:0 tvg-logo="https://m.cdntv.online/tvg-logo/3z2tyixwanvb/DoctorStrange1.jpg" group-title="Здоровье",Доктор Стрэндж. (2016)
-#EXTGRP:Здоровье
-https://m.cdntv.online/f/3z2tyixwanvb/Doctor_Strange_2016.m3u8
-#EXTINF:0 tvg-logo="https://m.cdntv.online/tvg-logo/3z2tyixwanvb/DoctorStrange2.jpg" group-title="Здоровье",Доктор Стрэндж: В мультивселенной безумия. (2022)
-#EXTGRP:Здоровье
-https://m.cdntv.online/f/3z2tyixwanvb/Doctor_Strange_in_the_Multiverse_of_Madness_2022.m3u8
-#EXTINF:0 tvg-id="zhivi" group-title="Здоровье",Живи
-#EXTGRP:Здоровье
-https://s06.watcher.uz/117/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb250cmFjdF9pZCI6MjcwMTc3LCJsb2dpbiI6InR2LTI3MDE3NyIsInRlbXBvcmFyeSI6ZmFsc2UsImlzX29hdXRoIjpmYWxzZSwiY3JlYXRlZF90aW1lIjoxNjUwMjgzMDI3fQ.LadLj4b6plIxTGCWntQQqsQGZ3R9EsvwhaXQd1sur2g%3A15
-#EXTINF:0 tvg-id="zhivi-aktivno" group-title="Здоровье",Живи Активно FD
-#EXTGRP:Здоровье
-https://tinyurl.com/TvZaTak05/1405/tracks-v1a1/mono.m3u8
-#EXTINF:0 tvg-id="5881" tvg-logo="http://epg.one/img2/5881.png" tvg-rec="0" group-title="Здоровье",Живи Активно HD
-#EXTGRP:Здоровье
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/15143/index.m3u8
-#EXTINF:0 tvg-id="zhivi-aktivno" tvg-logo="http://epg.one/img2/5881.png" group-title="Здоровье",Живи Активноᴴᴰ
-#EXTGRP:Здоровье
-https://flussonic.mkpnet.ru/tv-fa810958620d77d8/video.m3u8
-#EXTINF:0 tvg-logo="https://m.cdntv.online/tvg-logo/3z2tyixwanvb/LastSwim.jpg" group-title="Здоровье",Живи сейчас (2024)
-#EXTGRP:Здоровье
-https://m.cdntv.online/f/3z2tyixwanvb/LastSwim.m3u8
-#EXTINF:0 tvg-id="zhivi" group-title="Здоровье",Живи! FD
-#EXTGRP:Здоровье
-https://stream1.cinerama.uz/1419/tracks-v1a1/mono.m3u8
-#EXTINF:0 tvg-id="113" tvg-logo="http://epg.one/img2/113.png" tvg-rec="0" group-title="Здоровье",ЖИВИ! HD
-#EXTGRP:Здоровье
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/19252/index.m3u8
-#EXTINF:0 tvg-id="Xzal-01-tricolor" tvg-logo="https://iptv.pm/images/epg/2008.png?v1794132943" group-title="Здоровье",Зал 1 (Шерлок Холмс и доктор Ватсон)
-#EXTGRP:Здоровье
-http://bel.seeetv.cc/play/2008/F301A2FBAA375E3/video.m3u8
-#EXTINF:0 tvg-id="zdorovoe-tv" tvg-logo="http://only4.tv/ch/6265.png" group-title="Здоровье",Здоровое ТВ FD*
-#EXTGRP:Здоровье
-http://stream2.cinerama.uz/1428/index.m3u8
-#EXTINF:0 tvg-id="2449" tvg-logo="http://epg.one/img2/2449.png" tvg-rec="3" group-title="Здоровье",Здоровое ТВ orig
-#EXTGRP:Здоровье
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9113/index.m3u8
-#EXTINF:0 tvg-logo="https://m.cdntv.online/tvg-logo/3z2tyixwanvb/MajorGrom.jpg" group-title="Здоровье",Майор Гром∶ Чумной Доктор (2021)
-#EXTGRP:Здоровье
-https://m.cdntv.online/f/3z2tyixwanvb/Major_Grom_Chumnoy_Doktor_2021.m3u8
-#EXTINF:0 tvg-id="simpleTVFakeEpgId" tvg-logo="https://suzukantv.at.ua/LOGO/mediateka.png" group-title="Здоровье",Наталья Гундарева. Чужое тело
-#EXTGRP:Здоровье
-https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/hd1440/157/550.mp4
-#EXTINF:0 tvg-logo="https://suzukantv.at.ua/LOGO/mediateka.png" group-title="Здоровье",Приключения Шерлока Холмса и доктора Ватсона
-#EXTGRP:Здоровье
-https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/high-wide/080/476.mp4
-#EXTINF:0 tvg-logo="https://m.cdntv.online/tvg-logo/3z2tyixwanvb/SherlokHolmsDvadcatyyVek.jpg" group-title="Здоровье",Приключения Шерлока Холмса и доктора Ватсона. Двадцатый век начинается (1986)
-#EXTGRP:Здоровье
-https://m.cdntv.online/f/3z2tyixwanvb/Sherlok_Watsom_XX_vek_1983.m3u8
-#EXTINF:0 tvg-logo="https://m.cdntv.online/tvg-logo/3z2tyixwanvb/SherlokHolmsSokrovishaAgry.jpg" group-title="Здоровье",Приключения Шерлока Холмса и доктора Ватсона. Сокровища Агры (1983)
-#EXTGRP:Здоровье
-https://m.cdntv.online/f/3z2tyixwanvb/Sokrovisha_Agry_1983.m3u8
-#EXTINF:0 tvg-logo="https://m.cdntv.online/tvg-logo/3z2tyixwanvb/SherlokHolmsZnakomstvo.jpg" group-title="Здоровье",Приключения Шерлока Холмса и доктора Ватсона: Знакомство (1979)
-#EXTGRP:Здоровье
-https://m.cdntv.online/f/3z2tyixwanvb/Sherlok_and_Watson_Znakomstvo_1979.m3u8
-#EXTINF:0 tvg-logo="https://m.cdntv.online/tvg-logo/3z2tyixwanvb/Korolj_Shantazha_1980.jpg" group-title="Здоровье",Приключения Шерлока Холмса и доктора Ватсона: Король шантажа (1980)
-#EXTGRP:Здоровье
-https://m.cdntv.online/f/3z2tyixwanvb/Korolj_Shantazha_1980.m3u8
-#EXTINF:0 tvg-logo="https://m.cdntv.online/tvg-logo/3z2tyixwanvb/SherlokHolmsKrovavayaNadpisj.jpg" group-title="Здоровье",Приключения Шерлока Холмса и доктора Ватсона: Кровавая надпись (1979)
-#EXTGRP:Здоровье
-https://m.cdntv.online/f/3z2tyixwanvb/Sherlok_and_Watson_Krovavaja_Nadpisj_1979.m3u8
-#EXTINF:0 tvg-logo="https://m.cdntv.online/tvg-logo/3z2tyixwanvb/Ohota_Na_Tigra_1980.jpg" group-title="Здоровье",Приключения Шерлока Холмса и доктора Ватсона: Охота на тигра (1980)
-#EXTGRP:Здоровье
-https://m.cdntv.online/f/3z2tyixwanvb/Ohota_Na_Tigra_1980.m3u8
-#EXTINF:0 tvg-logo="https://m.cdntv.online/tvg-logo/3z2tyixwanvb/SobakaBaskerviley.jpg" group-title="Здоровье",Приключения Шерлока Холмса и доктора Ватсона: Собака Баскервилей (1981)
-#EXTGRP:Здоровье
-https://m.cdntv.online/f/3z2tyixwanvb/Sobaka_Baskerviley_1981.m3u8
-#EXTINF:0 tvg-id="349" tvg-logo="http://epg.cdntv.online/img/349.png" group-title="Здоровье",Психология 21
-#EXTGRP:Здоровье
-http://cdntv.online/high/kf28bzwndi/349.m3u8
-#EXTINF:0 tvg-id="2450" tvg-logo="http://epg.one/img2/2450.png" tvg-rec="3" group-title="Здоровье",Психология orig
-#EXTGRP:Здоровье
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8N8N6MWKNCW38P/9114/index.m3u8
-#EXTINF:0 tvg-logo="https://m.cdntv.online/tvg-logo/3z2tyixwanvb/MindBodySpirit.jpg" group-title="Здоровье",Разум тело дух (2023)
-#EXTGRP:Здоровье
-https://m.cdntv.online/f/3z2tyixwanvb/MindBodySpirit.m3u8
-#EXTINF:0 tvg-id="6353" tvg-logo="http://epg.one/img2/6353.png" tvg-rec="0" group-title="Здоровье",Триколор Шерлок Холмс и доктор Ватсон
-#EXTGRP:Здоровье
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BQETB7GS453AKA/18126/index.m3u8
-#EXTINF:0 group-title="Здоровье",ЧебурТВ Доктор Кто
-#EXTGRP:Здоровье
-http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3531/stream.m3u8
-#EXTINF:0 group-title="Здоровье",ЧебурТв Доктор Хаус
-#EXTGRP:Здоровье
-http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3437/stream.m3u8
-#EXTINF:0 group-title="Здоровье",ЧебурТВ Доктор Хэрроу
-#EXTGRP:Здоровье
-http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3602/stream.m3u8
-#EXTINF:0 tvg-logo="https://m.cdntv.online/tvg-logo/3z2tyixwanvb/SherlokHolmsSmerteljnayaShvatka.jpg" group-title="Здоровье",Шерлок Холмс и доктор Ватсон: Смертельная схватка (1980)
-#EXTGRP:Здоровье
-https://m.cdntv.online/f/3z2tyixwanvb/Smerteljnaya_Shvatka_1980.m3u8
