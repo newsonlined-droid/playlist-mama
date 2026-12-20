@@ -1,4 +1,59 @@
 #EXTM3U url-tvg="http://epg.one/epg.xml.gz"
+#EXTM3U
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-12-14/f1/2f/f12f15ac176df55a979c5e6edc052a0c.jpg",Народный герой (фильм 2026) / Jana Nayagan
+https://salam-krd-retn-d148.rtbcdn.ru/dive/river-3-371.rtbcdn.ru/213eHbUEZkrONEijz9JdsQ/hls-vod/V6A_zzBvJrVtgwolEczoTA/1798144397/3500/0x5000c500e9cf3b23/fd77068aafad4321b60816a07f48430e.mp4.m3u8?i=1920x1080_3902
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-12-08/95/e9/95e933eefb89c2b6c27315731bd45a7a.jpg",Двойное убийство (фильм 2026) / Double Kill
+https://salam-krd-retn-d148.rtbcdn.ru/dive/river-3-354.rtbcdn.ru/gd8Mvolr9lssCvSEVAYUvQ/hls-vod/5L0S-VxpSUcdeJvBAAR_lg/1798144401/2550/0x5000039ce83802cd/789c861d2678490ab5fb2cfa0e9b042e.mp4.m3u8?i=1920x816_1158
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-26/8e/23/8e23d4c668eeae65f302403362bb902b.jpg",Уличный боец (фильм 2026) / Street Fighter
+https://salam-krd-bln-d147.rtbcdn.ru/dive/river-3-346.rtbcdn.ru/WQrJtWBkwM6Si0qSFRxYYg/hls-vod/lfcXj2BvswbA2Im5C-koqA/1798144405/2558/0x5000039ce8694309/b8f388272db8416abc63c6f3c63c36fc.mp4.m3u8?i=1920x1040_4449
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-12-05/97/1c/971c51885f1505488a40160cef0a1e9d.jpg",Спасенный (фильм 2026) / Rescue
+https://salam-krd-retn-d148.rtbcdn.ru/dive/river-3-399.rtbcdn.ru/LnvY3Kjx6VlKv2Biqolf0w/hls-vod/QkgfThD0yDEYNq-H-4kWOA/1798144409/2596/0x5000039ce8694199/2ef0a1b0c30e43e7aa769e5d41f02e7c.mp4.m3u8?i=1920x720_1516
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-12-05/e7/13/e713312a751b7080ccfe6bffaa9b2406.jpg",Королева у моря (фильм 2026) / Queen at Sea
+https://salam-krd-retn-d148.rtbcdn.ru/dive/river-3-3119.rtbcdn.ru/LBoli058hhvaOL-xDkVZZg/hls-vod/KN3ATzTvJlDn_UpqSuhI7g/1798144413/3364/0x5000c500fa77b12c/6de43de6bdea49bf8c3ee4ed8a198a1b.mp4.m3u8?i=1800x1080_4047
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-12-05/70/9b/709b5348edf3020463dbb8d988bcef6e.jpg",Никогда не сдавайся (фильм 2026) / Serangan Balik
+https://salam-krd-retn-d148.rtbcdn.ru/dive/river-3-399.rtbcdn.ru/20sYM-tCNDFOdunnx5aKWg/hls-vod/D7IWaw_XJvCCJ_I2QOVphA/1798144417/3346/0x5000c500e9cf14ca/579cb68b027645b3af6b23b690ab9450.mp4.m3u8?i=1920x1080_3166
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-12-05/99/5c/995c46edc05207fb6fbf2bcac7b74df8.jpg",Лесной пожар (фильм 2026) / Cortafuego / Firebreak
+https://salam-krd-retn-d148.rtbcdn.ru/dive/river-3-393.rtbcdn.ru/fT7hcxqHIB8d_fIm5fFR4A/hls-vod/KbWk7DECEPaBEdaVQuoMZQ/1798144421/2171/0x5000c500e6699303/690a16c8963f4d82aef351a86d1d48ff.mp4.m3u8?i=1920x1080_1865
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-12-05/b1/c4/b1c4957e3304ed6cfdce660b50debaca.jpg",Тыквенный роман (фильм 2026) / Тыквенная регата любви / Pumpkin Regatta Romance
+https://salam-krd-retn-d148.rtbcdn.ru/dive/river-3-393.rtbcdn.ru/BApomOsvo-LLuoyneJ58jQ/hls-vod/lYryvZlMi5At4k-TzdsqWg/1798144425/2608/0x5000039ce83806fd/8d57b782162c4ab689b9b17bdd7139a2.mp4.m3u8?i=1920x1080_4381
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-12-04/91/51/91517c622d49da717fd9cedb3b523357.jpg",Социальная расплата (фильм 2026) / The Social Reckoning
+https://salam-krd-retn-d148.rtbcdn.ru/dive/river-3-393.rtbcdn.ru/LgbJjLKwT6VXkuDl112P5A/hls-vod/jn2xOHcXQL_SfZf18jW07A/1798144429/3510/0x5000c500fa912fa4/fca1e8f19bb043758af3a5195d4127d6.mp4.m3u8?i=1920x800_1824
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-12-03/78/8a/788a6c8563da8a71f09c36a2b8fb7239.jpg",Любыми средствами (фильм 2026) / Любой ценой / By Any Means
+https://salam-krd-bln-d147.rtbcdn.ru/dive/river-3-370.rtbcdn.ru/OwuJWez1A-VufUMDyLJN3g/hls-vod/X6KXpbFUZj6_lP_zrQgmuw/1798144434/2566/0x5000039ce83806e5/525c939794d64d48bddafa0d0a2cda93.mp4.m3u8?i=1920x800_3254
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-12-03/f0/03/f003e4ead4454721ff1a4b7b5c89755f.jpg",Маленькие беглецы (фильмы 2026) / Tiny Fugitives
+https://salam-krd-rtk-d146.rtbcdn.ru/dive/river-3-374.rtbcdn.ru/NqrspnBCNtBu80AN73F4-w/hls-vod/XPBltNANx5Yzsou5Pmy-1g/1798144438/3546/0x5000c500faecd229/b6bce7b8a56f426c91b5cf523d6ee916.mp4.m3u8?i=1920x800_3023
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-12-02/c4/f5/c4f5ab8798a24469d314f81d379aea0c.jpg",Разум и чувства (фильм 2026) / Sense and Sensibility
+https://salam-krd-retn-d148.rtbcdn.ru/dive/river-3-3123.rtbcdn.ru/1-5ALtYgFyQTmomwcngxzQ/hls-vod/5jmoy7SJAVvDpjytrt4ViQ/1798144442/3506/0x5000c500fadf49c3/481076e8a28c4f42aacfefb800ceb401.mp4.m3u8?i=1800x1080_2474
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-12-02/d0/28/d028c2d7ef7201702136b3cb6cef4653.jpg",Старый лис (фильм 2026) / Lao jiang hu
+https://salam-krd-rtk-d146.rtbcdn.ru/dive/river-3-399.rtbcdn.ru/TLUx9CeFnqg73HxHb3beWQ/hls-vod/MsBpqfjM7PtfVe2pp-V_6A/1798144446/2556/0x5000039ce8409ae9/d8cb6113a2ae46e99a0bfda49528df45.mp4.m3u8?i=1920x800_2221
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-12-01/29/3c/293c02798fd954bd75db18da21daceb8.jpg",Апокалипсис Z: Новый мир (фильм 2026) / Apocalipsis Z: Nuevo Mundo
+https://salam-krd-rtk-d146.rtbcdn.ru/dive/river-3-373.rtbcdn.ru/_4hQlEunUvRFLr0FDvqJJQ/hls-vod/0GWI4sgad28mEHT9OJTMaw/1798144450/3544/0x5000c500fae077db/ba68becfe6a64a4aa945e80a94f09bb5.mp4.m3u8?i=1920x800_3346
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-12-01/f0/43/f0439dc9db245631b7cfea5fdc340969.jpg",Идеальное Рождество для собаки (фильм 2026) / A Dog's Perfect Christmas
+https://river-ntv-rtk-d429.rtbcdn.ru/hls-vod/AafzVmiQM-MyO8X_cgPADw/1798144454/3334/0x5000c500e9cfb1a5/d26e3ef8124840c7b6955a0db21c4086.mp4.m3u8?i=1920x1080_2591
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-30/30/f0/30f0b6de5076c5b8e0571897a2482602.jpg",Matchbox. Фильм (фильм 2026) / Matchbox: The Movie
+https://river-ntv-rtk-d406.rtbcdn.ru/hls-vod/KTFwzBdub1y2hAPsgmlWQQ/1798144459/3486/0x5000c500fae432a8/3e9898eb55854f5eb4c6c49f55b00b9e.mp4.m3u8?i=1920x800_2752
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-27/12/84/12841d800bebb6085ab653486642e67b.jpg",Приезжий (фильм 2026) / The Incomer
+https://river-ntv-rtk-d406.rtbcdn.ru/hls-vod/dLk1jHjUuBcVdAgaTPZ2lA/1798144464/2207/0x5000c5007446bd9a/f19dc3906d2c40d4acf2a7272e2aabe9.mp4.m3u8?i=1920x800_2205
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-27/99/27/9927f6583112e76c70314b52c032d028.jpg",Не такой уж незнакомый (фильм 2026) / Mniej obcy / Less of a Stranger
+https://river-m9-rtk-d386.rtbcdn.ru/hls-vod/sa-KTPh0X_5vFx0N6Q7DBQ/1798144468/3544/0x5000c500fae078be/4284923fd5814a85bf5ddc3653a0b622.mp4.m3u8?i=1920x1080_3857
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-26/95/0e/950e3b89ed9afe228739929c72341cbb.jpg",Жестокие руки (фильм 2026) / Cruel Hands
+https://river-m9-rtk-391.rtbcdn.ru/hls-vod/M7YnAgnM1s0xzhoc38jQMQ/1798144473/2592/0x5000039ce8397669/c676f9414f23429f89fa7b9746f2d783.mp4.m3u8?i=1800x1080_2730
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-25/ef/82/ef82bd6b3259312098b27c49d56a2f2c.jpg",Шары вверх (фильм 2026) / Balls Up
+https://river-m9-rtk-d385.rtbcdn.ru/hls-vod/iMw_T5y0FH8dOLiI47UIDw/1798144477/2608/0x5000039ce8380715/45bc371198834cd79859eca45595a268.mp4.m3u8?i=1920x800_4427
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-25/c4/8c/c48c8f20c90c2e9a52d511303228c825.jpg",Шведский дипломат (фильм 2026) / Den svenska länken
+https://river-ntv-rtk-d410.rtbcdn.ru/hls-vod/zQXl0GUvoAcejCc7PRKhBQ/1798144481/2510/0x5000039ce83836c5/899da971409a4e2fb1b5fd698460038c.mp4.m3u8?i=1920x1080_2464
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-25/e2/7d/e27d65b0c58a9ad2a51c2bdc73421e7a.jpg",Момент (фильм 2026) / The Moment
+https://river-m9-rtk-388.rtbcdn.ru/hls-vod/jSQN8ADxvWvXgtPTyqVnTg/1798144486/2682/0x5000039ce83a12c9/13e8cf149d9e4fc9a4d8656219cc2dc5.mp4.m3u8?i=1792x1080_2571
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-21/e0/0c/e00cbb5a93c0942d3912a5b921a0ad86.jpg",Позвоните моему агенту! Фильм (фильм 2026) / Десять процентов. Фильм / Dix pour cent, le film
+https://river-m9-rtk-d386.rtbcdn.ru/hls-vod/q2Xvht3tdP3CctkRE3VrzQ/1798144490/3504/0x5000c500fae0ae0e/27ce8dab5b29442b97e8258d45ad67d5.mp4.m3u8?i=1920x1080_7261
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-21/7b/a7/7ba76df72be8ffa27bb7c3eaa5385b55.jpg",Цвета зла: Чёрный (фильм 2026) / Kolory zła. Czerń
+https://river-ntv-rtk-d405.rtbcdn.ru/hls-vod/spCHCQKqjd_PCp6VHKpoIQ/1798144494/3552/0x5000c500faded21d/a37350cead2343e7a21c05a2eff20fea.mp4.m3u8?i=1920x1080_3465
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-20/25/63/25637a0abb635dc3679ed9d0917779b2.jpg",Незнакомцы. Глава 3 (фильм 2026) / The Strangers: Chapter 3
+https://river-m9-rtk-d385.rtbcdn.ru/hls-vod/QDyu8-8Xn66Ltw-ZFpV-_A/1798144499/3302/0x5000c500e9cf3b9b/2e80616fff89482a99ba83fdfbc23797.mp4.m3u8?i=1920x800_1680
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-19/88/4e/884e2b1befa6e88b3b20bc0b90cda0b8.jpg",На краю Оук-стрит (фильм 2026) / The End of Oak Street
+https://river-m9-rtk-391.rtbcdn.ru/hls-vod/Vh20Ha7FKCXNPO0UXd05oA/1798144503/3590/0x5000c500fae08bee/f89ab941bc114194be2cbfab9e7ab1a4.mp4.m3u8?i=1920x800_3064
+#EXTINF:-0 group-title="Фильмы 2026" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-25/cc/22/cc2219f400eeed4ebc2ed4952f48fb55.jpg",Приглашение (фильм 2026) / The Invite
+https://river-ntv-rtk-d444.rtbcdn.ru/hls-vod/3NtXCVt1hMCSal_90X6OGw/1798144508/3322/0x5000c500e9ebfce3/fa05b3fee088400bb08eb176d5c4ad3f.mp4.m3u8?i=1920x1040_3184
 #EXTINF:0 group-title="ТНТ",AlisaTv Tnt
 #EXTGRP:ТНТ
 http://streamer.enchart.one/42/51dbea5c1616dae45ff66fe49bd5f744a8a668f3/3148/stream.m3u8
